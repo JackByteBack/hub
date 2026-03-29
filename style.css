@@ -113,3 +113,35 @@
   font-weight: 500;
   display: none;
 }
+
+/* --- Mobile Fix: Filling Gaps in Video Portal --- */
+@media only screen and (max-width: 1068px) {
+  .section-design .subsection-design.spacer-top {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  
+  .section-design .video-container.type-portal {
+    height: 100dvh !important;
+    width: 100vw !important;
+  }
+  
+  .section-design .sticky-element {
+    height: 100dvh !important;
+    top: 0 !important;
+  }
+  
+  /* Remove potential bottom gaps */
+  .section-design .scroll-container {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}
+
+/* Ensure body doesn't cause overflow gaps */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+}
