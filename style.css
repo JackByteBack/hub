@@ -2,6 +2,39 @@
    TCET Unofficial Hub - Custom Styles
    ============================================= */
 
+/* --- Image Face-Anchor Fix (all devices) --- */
+/* object-position: center top ensures portrait/group photos always show faces */
+.card-image,
+.hero-img,
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  /* top-anchored — faces stay visible on all screen sizes */
+  display: block;
+}
+
+/* iPad landscape & portrait */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  .card-image,
+  .hero-img,
+  .card img {
+    object-position: center top;
+  }
+}
+
+/* Android phones & small screens */
+@media (max-width: 767px) {
+
+  .card-image,
+  .hero-img,
+  .card img {
+    object-position: center top;
+  }
+}
+
 /* --- Preorder Modal Overlay --- */
 #preorder-modal {
   display: none;
@@ -112,4 +145,13 @@
   font-size: 15px;
   font-weight: 500;
   display: none;
+}
+
+/* --- Display full image and fill gap on tablet/desktop --- */
+@media (min-width: 768px) {
+  .overview-design-drawer-dual-knit-band img,
+  .overview-design-drawer-dual-knit-band {
+    object-fit: contain !important;
+    background-color: #1f1209; /* Dark mahogany background to fill the gap */
+  }
 }
