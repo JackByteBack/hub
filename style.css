@@ -6,11 +6,13 @@
 /* object-position: center top ensures portrait/group photos always show faces */
 .card-image,
 .hero-img,
-.card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
+.card img,
+.portal-video,
+.video-wrapper video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
   /* top-anchored — faces stay visible on all screen sizes */
   display: block;
 }
@@ -149,9 +151,126 @@
 
 /* --- Display full image and fill gap on tablet/desktop --- */
 @media (min-width: 768px) {
+
   .overview-design-drawer-dual-knit-band img,
   .overview-design-drawer-dual-knit-band {
     object-fit: contain !important;
-    background-color: #1f1209; /* Dark mahogany background to fill the gap */
+    background-color: #1f1209;
+    /* Dark mahogany background to fill the gap */
+  }
+}
+
+/* =============================================
+   GAP FIX: White strip above videos (iPhone & iPad)
+   The Apple start-frame placeholder picture loads a
+   blank 1×1 GIF that Apple's own JS normally hides.
+   On self-hosted builds that JS never fires, leaving
+   a tall white rectangle above every video.
+   Fix: collapse the start-frame once the video/media
+   has loaded, and force height:0/overflow:hidden so
+   there is zero gap on all devices.
+   ============================================= */
+
+/* Immediately zero out any start-frame that contains the blank GIF placeholder */
+.start-frame {
+  display: none !important;
+}
+
+/* When the src is the transparent 1×1 placeholder, the img has no natural height –
+   collapse the whole picture wrapper to zero on mobile/tablet */
+@media (max-width: 1024px) {
+  .start-frame {
+    max-height: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 0 !important;
+    font-size: 0 !important;
+    display: block !important;
+  }
+
+  /* But only for the video-wrapper's own start-frame, not drawer card start-frames */
+  .video-wrapper>.start-frame,
+  .video-wrapper>picture.start-frame {
+    max-height: 0 !important;
+    height: 0 !important;
+  }
+}
+
+/* Same fix for desktop – the gap can appear there too if Apple's JS is blocked */
+.video-wrapper>.start-frame img[src*="data:image/gif"],
+.video-wrapper>.start-frame source[srcset*="data:image/gif"] {
+  display: none !important;
+}
+
+/* Collapse the sticky-element top padding that creates the white space */
+@media (max-width: 1068px) {
+  .section-design .sticky-element .video-container.type-portal {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  /* The video-wrapper itself can have excess top space from Apple's layout */
+  .section-design .video-wrapper {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+}
+
+/* =============================================
+   ANDROID SWIPE / SLIDE ANIMATION
+   Reproduces the iOS momentum-style horizontal
+   swipe for the design-drawer card carousel on
+   Android Chrome/WebView (which lacks the native
+   iOS scroll-snap inertia feel).
+   ============================================= */
+
+/* Ensure the drawer list scrolls horizontally with snap on all platforms */
+.design-drawer-list,
+.drawer-list,
+[class*="drawer-list"] {
+  display: flex !important;
+  flex-direction: row !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  /* iOS momentum */
+  scroll-snap-type: x mandatory !important;
+  -ms-overflow-style: none !important;
+  /* hide scrollbar IE/Edge */
+  scrollbar-width: none !important;
+  /* hide scrollbar Firefox */
+  scroll-behavior: smooth !important;
+}
+
+.design-drawer-list::-webkit-scrollbar,
+.drawer-list::-webkit-scrollbar,
+[class*="drawer-list"]::-webkit-scrollbar {
+  display: none !important;
+  /* hide scrollbar Chrome/Safari/Android */
+}
+
+/* Each drawer card snaps cleanly */
+.design-drawer-item,
+.drawer-item,
+[class*="drawer-item"] {
+  scroll-snap-align: start !important;
+  flex-shrink: 0 !important;
+}
+
+/* Android-specific: add touch-action to enable horizontal swipe
+   without conflicting with vertical page scroll */
+@media (pointer: coarse) {
+
+  .design-drawer-list,
+  .drawer-list,
+  [class*="drawer-list"] {
+    touch-action: pan-x !important;
+  }
+
+  /* Smooth transition on cards when swiped, matching iOS spring feel */
+  .design-drawer-item,
+  .drawer-item,
+  [class*="drawer-item"] {
+    transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
   }
 }
