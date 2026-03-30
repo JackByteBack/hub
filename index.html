@@ -611,7 +611,7 @@
                 </span>
               </li>
               <li class="ac-ln-menu-item">
-                <a href="tech-specs.html" target="_blank" class="ac-ln-menu-link" data-analytics-title="tech specs"> Tech Specs
+                <a href="#" class="ac-ln-menu-link" id="tech-specs-link" data-analytics-title="tech specs"> Tech Specs
                 </a>
               </li>
               <li class="ac-ln-menu-item">
@@ -5207,6 +5207,41 @@
       }
 
       closeBtn.addEventListener('click', closeMenu);
+
+      // Tech Specs Video Click Handler
+      var techSpecsLink = document.getElementById('tech-specs-link');
+      if (techSpecsLink) {
+        techSpecsLink.addEventListener('click', function (e) {
+          e.preventDefault();
+          var videoUrl = 'https://res.cloudinary.com/dyl7nsmr6/video/upload/v1774892612/My_project_15_s3g793.mp4';
+          var newWindow = window.open('', '_blank');
+          if (newWindow) {
+            newWindow.document.write('<!DOCTYPE html>' +
+              '<html lang="en">' +
+              '<head>' +
+              '<meta charset="UTF-8">' +
+              '<meta name="viewport" content="width=device-width, initial-scale=1.0">' +
+              '<title>Tech Specs Video</title>' +
+              '<style>' +
+              'body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #000; display: flex; align-items: center; justify-content: center; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }' +
+              'video { width: 100vw; height: 100vh; object-fit: contain; }' +
+              '</style>' +
+              '</head>' +
+              '<body>' +
+              '<video id="v" src="' + videoUrl + '" autoplay controls playsinline></video>' +
+              '<script>' +
+              'var v = document.getElementById("v");' +
+              'v.volume = 1.0;' +
+              'v.play().catch(function() { ' +
+              '  console.log("Autoplay blocked, waiting for interaction"); ' +
+              '});' +
+              '<\/script>' +
+              '</body>' +
+              '</html>');
+            newWindow.document.close();
+          }
+        });
+      }
     })();
   </script>
 </body>
