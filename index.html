@@ -64,7 +64,9 @@
     /* Fix image zooming and responsiveness — show faces (top anchor) */
     .card-image,
     .hero-img,
-    .card img {
+    .card img,
+    .portal-video,
+    .video-wrapper video {
       width: 100% !important;
       height: 100% !important;
       object-fit: cover !important;
@@ -78,7 +80,9 @@
 
       .card-image,
       .hero-img,
-      .card img {
+      .card img,
+      .portal-video,
+      .video-wrapper video {
         object-position: center top !important;
       }
     }
@@ -88,7 +92,9 @@
 
       .card-image,
       .hero-img,
-      .card img {
+      .card img,
+      .portal-video,
+      .video-wrapper video {
         object-fit: cover !important;
         object-position: center top !important;
       }
@@ -99,7 +105,9 @@
 
       .card-image,
       .hero-img,
-      .card img {
+      .card img,
+      .portal-video,
+      .video-wrapper video {
         object-position: center top !important;
       }
     }
@@ -3432,14 +3440,14 @@
                                 alt &gt;
                                 &lt;/picture&gt;
                               </noscript>
-                              <video id="card-apps-selection-video" preload="none" muted="" playsinline="" loop=""
+                              <video id="card-apps-selection-video" preload="auto" muted="" playsinline="" loop="" autoplay=""
                                 data-inline-media=""
-                                data-inline-media-plugins="ObjectFitFix, AnimLoad, ViewportSourceBaseRes, PlayPauseButtonDisable, PlayProgress"
-                                data-inline-media-basepath="https://www.apple.com/105/media/us/apple-vision-pro/2025/fda8750c-030b-40f2-a0f7-60ba2db6b547/anim/drawer-apps-familiar-apps/"
+                                data-inline-media-plugins="ObjectFitFix, PlayPauseButtonDisable, PlayProgress"
                                 data-inline-media-play-keyframe="{ &#34;start&#34;: &#34;t - 100vh&#34;, &#34;end&#34;: &#34;b&#34; }"
                                 data-inline-media-pause-on-exit="true" data-inline-media-reset-on-exit="true"
                                 aria-label="Person in living room wearing TCET Hub presses top button to display multiple app icons floating in space animation"
                                 role="img">
+                                <source src="https://res.cloudinary.com/dyl7nsmr6/video/upload/v1774877744/IMG_2021_omsyf7.mp4" type="video/mp4">
                               </video>
                             </div>
                             <div class="inline-media-ui" data-inline-media-controller="card-apps-selection-video">
