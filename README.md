@@ -1,11 +1,23 @@
 TCET Unofficial Hub
 An unofficial information hub for Thakur College of Engineering and Technology (TCET), built by rebranding the Apple Vision Pro product page with custom TCET content, branding, and a waitlist system.
 
+
+
+
+
+
+
 Project Structure
+
+
+
 .
 ├── index.html      # Main page (rebranded Apple Vision Pro layout)
 ├── style.css       # Custom styles — modal, form, responsive overrides
 └── script.js       # Modal open/close logic and waitlist form handler
+
+
+
 
 Features
 Waitlist / Pre-order Modal
