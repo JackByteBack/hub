@@ -61,24 +61,46 @@
       font-weight: 700;
     }
 
-    /* Fix image zooming and responsiveness */
+    /* Fix image zooming and responsiveness — show faces (top anchor) */
     .card-image,
     .hero-img,
     .card img {
       width: 100% !important;
       height: 100% !important;
       object-fit: cover !important;
-      object-position: center !important;
+      object-position: center top !important;
+      /* anchors to top so faces are never cropped */
       display: block;
     }
 
-    @media (max-width: 734px) {
+    /* iPad (768–1024px) */
+    @media (min-width: 768px) and (max-width: 1024px) {
+
+      .card-image,
+      .hero-img,
+      .card img {
+        object-position: center top !important;
+      }
+    }
+
+    /* Android / small phones (≤480px) */
+    @media (max-width: 480px) {
 
       .card-image,
       .hero-img,
       .card img {
         object-fit: cover !important;
-        /* Changed from contain to cover to fill the gaps */
+        object-position: center top !important;
+      }
+    }
+
+    /* Mid-range phones & small tablets (481–767px) */
+    @media (min-width: 481px) and (max-width: 767px) {
+
+      .card-image,
+      .hero-img,
+      .card img {
+        object-position: center top !important;
       }
     }
   </style>
@@ -844,20 +866,20 @@
                           <picture id="overview-design-drawer-dual-knit-band-1"
                             class="overview-design-drawer-dual-knit-band card-image" data-lazy="">
                             <source data-empty=""
-                              srcset="https://ik.imagekit.io/slrw2mdcm/Firefly_Gemini%20Flash_Now%20add%20the%20referral%20image,%20I%20provided%20you%20first%20on%20their%20hand%20playing%20with%20the%20image%20428110.png"
+                              srcset="https://ik.imagekit.io/slrw2mdcm/Firefly_Gemini%20Flash_Now%20add%20the%20referral%20image,%20I%20provided%20you%20first%20on%20their%20hand%20playing%20with%20the%20image%20428110.png?updatedAt=1774784988624"
                               media="(min-width:0px)" />
                             <img
-                              src="https://ik.imagekit.io/slrw2mdcm/Firefly_Gemini%20Flash_Now%20add%20the%20referral%20image,%20I%20provided%20you%20first%20on%20their%20hand%20playing%20with%20the%20image%20428110.png"
+                              src="https://ik.imagekit.io/slrw2mdcm/Firefly_Gemini%20Flash_Now%20add%20the%20referral%20image,%20I%20provided%20you%20first%20on%20their%20hand%20playing%20with%20the%20image%20428110.png?updatedAt=1774784988624"
                               onload="window.__lp?.(event)"
                               alt="Person wearing TCET Hub, assembled with Dual Knit Band" />
                           </picture>
                           <noscript>
                             &lt;picture class=&#34;overview-design-drawer-dual-knit-band card-image&#34;&gt;
                             &lt;source
-                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/Firefly_Gemini%20Flash_Now%20add%20the%20referral%20image,%20I%20provided%20you%20first%20on%20their%20hand%20playing%20with%20the%20image%20428110.png&#34;
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/Firefly_Gemini%20Flash_Now%20add%20the%20referral%20image,%20I%20provided%20you%20first%20on%20their%20hand%20playing%20with%20the%20image%20428110.png?updatedAt=1774784988624&#34;
                             media=&#34;(min-width:0px)&#34; /&gt;
                             &lt;img
-                            src=&#34;https://ik.imagekit.io/slrw2mdcm/Firefly_Gemini%20Flash_Now%20add%20the%20referral%20image,%20I%20provided%20you%20first%20on%20their%20hand%20playing%20with%20the%20image%20428110.png&#34;
+                            src=&#34;https://ik.imagekit.io/slrw2mdcm/Firefly_Gemini%20Flash_Now%20add%20the%20referral%20image,%20I%20provided%20you%20first%20on%20their%20hand%20playing%20with%20the%20image%20428110.png?updatedAt=1774784988624&#34;
                             alt=&#34;Person wearing TCET Hub, assembled with Dual Knit Band&#34; &gt;
                             &lt;/picture&gt;
                           </noscript>
@@ -1654,26 +1676,24 @@
                             <source data-empty=""
                               srcset="data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
                               media="(min-width:0px)" />
-                            <img
-                              src="https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/multiview__esktpswafj42_large.jpg"
-                              onload="window.__lp?.(event)"
+                            <img src="https://ik.imagekit.io/slrw2mdcm/IMG_4239.png" onload="window.__lp?.(event)"
                               alt="A person wearing TCET Hub is sitting on a couch in a living room, displayed in front of them is a large video screen alongside two smaller screens, each showing a different sporting event. Below the large screen is a selection window that reads: Add More" />
                           </picture>
                           <noscript>
                             &lt;picture class=&#34;overview-experiences-entertainment-drawer-multiview
                             card-image&#34;&gt;
                             &lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/multiview__esktpswafj42_small.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/multiview__esktpswafj42_small_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_4239.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_4239.png
                             2x&#34; media=&#34;(max-width:734px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/multiview__esktpswafj42_medium.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/multiview__esktpswafj42_medium_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_4239.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_4239.png
                             2x&#34; media=&#34;(max-width:1068px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/multiview__esktpswafj42_large.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/multiview__esktpswafj42_large_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_4239.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_4239.png
                             2x&#34; media=&#34;(min-width:0px)&#34; /&gt;
                             &lt;img
-                            src=&#34;/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/multiview__esktpswafj42_large.jpg&#34;
+                            src=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_4239.png&#34;
                             alt=&#34;A person wearing TCET Hub is sitting on a couch in a living room, displayed
                             in front of them is a large video screen alongside two smaller screens, each showing a
                             different sporting event. Below the large screen is a selection window that reads: Add
@@ -1821,26 +1841,24 @@
                             <source data-empty=""
                               srcset="data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
                               media="(min-width:0px)" />
-                            <img
-                              src="https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/travel_mode__ecldu3pcb6gm_large.jpg"
-                              onload="window.__lp?.(event)"
+                            <img src="https://ik.imagekit.io/slrw2mdcm/IMG_5776.png" onload="window.__lp?.(event)"
                               alt="Person seated on an airplane wearing TCET Hub assembled with Dual Knit Band" />
                           </picture>
                           <noscript>
                             &lt;picture class=&#34;overview-experiences-entertainment-drawer-travel-mode
                             card-image&#34;&gt;
                             &lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/travel_mode__ecldu3pcb6gm_small.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/travel_mode__ecldu3pcb6gm_small_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_5776.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_5776.png
                             2x&#34; media=&#34;(max-width:734px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/travel_mode__ecldu3pcb6gm_medium.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/travel_mode__ecldu3pcb6gm_medium_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_5776.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_5776.png
                             2x&#34; media=&#34;(max-width:1068px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/travel_mode__ecldu3pcb6gm_large.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/travel_mode__ecldu3pcb6gm_large_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_5776.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_5776.png
                             2x&#34; media=&#34;(min-width:0px)&#34; /&gt;
                             &lt;img
-                            src=&#34;/v/apple-vision-pro/j/images/overview/experiences/entertainment/drawer/travel_mode__ecldu3pcb6gm_large.jpg&#34;
+                            src=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_5776.png&#34;
                             alt=&#34;Person seated on an airplane wearing TCET Hub assembled with Dual Knit
                             Band&#34; &gt;
                             &lt;/picture&gt;
@@ -2656,26 +2674,24 @@
                             <source data-empty=""
                               srcset="data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
                               media="(min-width:0px)" />
-                            <img
-                              src="https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/memory_movie__ft1rkxjmgqum_large.jpg"
-                              onload="window.__lp?.(event)"
+                            <img src="https://ik.imagekit.io/slrw2mdcm/IMG_6364.png" onload="window.__lp?.(event)"
                               alt="A person in a photograph sitting on the floor in a light-filled, wood-paneled room, the words London Memories September 2024 trip shown over the photograph, interface of the memory movie experience in the Photos app of TCET Hub around the photograph and words" />
                           </picture>
                           <noscript>
                             &lt;picture class=&#34;overview-experiences-photos-videos-drawer-memory-movie
                             card-image&#34;&gt;
                             &lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/memory_movie__ft1rkxjmgqum_small.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/memory_movie__ft1rkxjmgqum_small_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6364.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6364.png
                             2x&#34; media=&#34;(max-width:734px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/memory_movie__ft1rkxjmgqum_medium.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/memory_movie__ft1rkxjmgqum_medium_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6364.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6364.png
                             2x&#34; media=&#34;(max-width:1068px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/memory_movie__ft1rkxjmgqum_large.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/memory_movie__ft1rkxjmgqum_large_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6364.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6364.png
                             2x&#34; media=&#34;(min-width:0px)&#34; /&gt;
                             &lt;img
-                            src=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/memory_movie__ft1rkxjmgqum_large.jpg&#34;
+                            src=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6364.png&#34;
                             alt=&#34;A person in a photograph sitting on the floor in a light-filled, wood-paneled room,
                             the words London Memories September 2024 trip shown over the photograph, interface of the
                             memory movie experience in the Photos app of TCET Hub around the photograph and
@@ -2778,26 +2794,24 @@
                             <source data-empty=""
                               srcset="data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
                               media="(min-width:0px)" />
-                            <img
-                              src="https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/top_button__btvsc4mfgcb6_large.jpg"
-                              onload="window.__lp?.(event)"
+                            <img src="https://ik.imagekit.io/slrw2mdcm/IMG_6360.png" onload="window.__lp?.(event)"
                               alt="Close-up view shows the curved top-left corner of TCET Hub, the top button has the same aluminum finish as the TCET Hub frame, the curved glass of the front and part of the top air vent are also shown" />
                           </picture>
                           <noscript>
                             &lt;picture class=&#34;overview-experiences-photos-videos-drawer-top-button
                             card-image&#34;&gt;
                             &lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/top_button__btvsc4mfgcb6_small.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/top_button__btvsc4mfgcb6_small_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6360.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6360.png
                             2x&#34; media=&#34;(max-width:734px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/top_button__btvsc4mfgcb6_medium.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/top_button__btvsc4mfgcb6_medium_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6360.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6360.png
                             2x&#34; media=&#34;(max-width:1068px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/top_button__btvsc4mfgcb6_large.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/top_button__btvsc4mfgcb6_large_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6360.png,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6360.png
                             2x&#34; media=&#34;(min-width:0px)&#34; /&gt;
                             &lt;img
-                            src=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/top_button__btvsc4mfgcb6_large.jpg&#34;
+                            src=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6360.png&#34;
                             alt=&#34;Close-up view shows the curved top-left corner of TCET Hub, the top button
                             has the same aluminum finish as the TCET Hub frame, the curved glass of the front
                             and part of the top air vent are also shown&#34; &gt;
@@ -2824,8 +2838,7 @@
                             <source data-empty=""
                               srcset="data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
                               media="(min-width:0px)" />
-                            <img
-                              src="https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/spatial_videos__zzd227ws8lu6_large.jpg"
+                            <img src="https://ik.imagekit.io/slrw2mdcm/IMG_6326.png?updatedAt=1774872106283"
                               onload="window.__lp?.(event)"
                               alt="iPhone 17 Pro, silver, back exterior, pro camera system, three lenses, microphone, flash" />
                           </picture>
@@ -2833,17 +2846,17 @@
                             &lt;picture class=&#34;overview-experiences-photos-videos-drawer-spatial-videos
                             card-image&#34;&gt;
                             &lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/spatial_videos__zzd227ws8lu6_small.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/spatial_videos__zzd227ws8lu6_small_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6326.png?updatedAt=1774872106283,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6326.png?updatedAt=1774872106283
                             2x&#34; media=&#34;(max-width:734px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/spatial_videos__zzd227ws8lu6_medium.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/spatial_videos__zzd227ws8lu6_medium_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6326.png?updatedAt=1774872106283,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6326.png?updatedAt=1774872106283
                             2x&#34; media=&#34;(max-width:1068px)&#34; /&gt;&lt;source
-                            srcset=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/spatial_videos__zzd227ws8lu6_large.jpg,
-                            https://www.apple.com/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/spatial_videos__zzd227ws8lu6_large_2x.jpg
+                            srcset=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6326.png?updatedAt=1774872106283,
+                            https://ik.imagekit.io/slrw2mdcm/IMG_6326.png?updatedAt=1774872106283
                             2x&#34; media=&#34;(min-width:0px)&#34; /&gt;
                             &lt;img
-                            src=&#34;/v/apple-vision-pro/j/images/overview/experiences/photos-videos/drawer/spatial_videos__zzd227ws8lu6_large.jpg&#34;
+                            src=&#34;https://ik.imagekit.io/slrw2mdcm/IMG_6326.png?updatedAt=1774872106283&#34;
                             alt=&#34;iPhone 17 Pro, silver, back exterior, pro camera system, three lenses, microphone,
                             flash&#34; &gt;
                             &lt;/picture&gt;
@@ -3287,26 +3300,65 @@
                   alt &gt;
                   &lt;/picture&gt;
                 </noscript>
-                <video class="portal-video" id="apps-video" preload="none" muted="" playsinline="" loop=""
+                <video class="portal-video" id="apps-video" preload="auto" muted="" playsinline="" loop=""
                   data-inline-media=""
-                  data-inline-media-plugins="ObjectFitFix, AnimLoad, AnimPlayReset, ViewportSourceBaseRes, PlayPauseButtonDisable, PlayProgress"
-                  data-inline-media-basepath="https://www.apple.com/105/media/us/apple-vision-pro/2025/fda8750c-030b-40f2-a0f7-60ba2db6b547/anim/experience-apps/"
-                  data-inline-media-load-keyframe="{&#34;start&#34;: &#34;t - 150vh&#34;, &#34;end&#34;: &#34;b + 100vh&#34;}"
-                  data-inline-media-play-keyframe="{&#34;start&#34;: &#34;a0t - 70vh&#34;, &#34;end&#34;: &#34;a0b&#34;, &#34;anchors&#34;:[&#34;.subsection-apps .scroll-container&#34;]}"
-                  data-inline-media-reset-keyframe="{&#34;start&#34;: &#34;a0t - 100vh&#34;, &#34;end&#34;: &#34;a0b&#34;, &#34;anchors&#34;:[&#34;.subsection-apps .scroll-container&#34;], &#34;disabledWhen&#34;: [&#34;reduced-motion&#34;]}"
+                  data-inline-media-plugins="PlayPauseButtonDisable, PlayProgress"
                   data-inline-media-pause-on-exit="true" data-inline-media-reset-on-exit="true"
-                  aria-label="TCET Hub users interacting with apps and games animation" role="img">
+                  aria-label="TCET Hub users interacting with apps and games animation" role="img"
+                  style="object-fit:cover;object-position:center center;">
+                  <source src="https://res.cloudinary.com/dyl7nsmr6/video/upload/v1774877744/IMG_2021_omsyf7.mp4" type="video/mp4">
                 </video>
               </div>
               <div class="inline-media-ui" data-inline-media-controller="apps-video">
-                <button class="play-pause-button" disabled="" data-inline-media-control="PlayPause"
+                <button class="play-pause-button play-pause-shadow-rm" data-inline-media-control="PlayPause"
                   data-analytics-title-play="play apps video" data-analytics-click-play="prop3:play apps video"
                   data-analytics-title-pause="pause apps video" data-analytics-click-pause="prop3:pause apps video"
-                  data-focus-expression="{ &#34;expression&#34;: &#34;a0t - 25vh&#34;, &#34;anchors&#34;:[&#34;.subsection-apps&#34;], &#34;focus-delay&#34;: true, &#34;tabindex&#34;: 0 }"
                   data-analytics-intrapage-link="" data-aria-playing="pause Apps animation"
                   data-aria-paused="play Apps animation" data-aria-loading="Apps animation, loading"
-                  aria-label="Apps animation, loading">
+                  aria-label="play video" id="apps-video-playpause-btn">
                 </button>
+                <script>
+                  (function () {
+                    function initAppsBtn() {
+                      var video = document.getElementById('apps-video');
+                      var btn = document.getElementById('apps-video-playpause-btn');
+                      if (!video || !btn) return;
+                      // IntersectionObserver to play/pause intelligently on scroll
+                      var observer = new IntersectionObserver(function(entries) {
+                        entries.forEach(function(entry) {
+                          if (entry.isIntersecting) {
+                            video.play();
+                            btn.setAttribute('aria-label', 'pause video');
+                            btn.classList.add('playing');
+                          } else {
+                            video.pause();
+                            btn.setAttribute('aria-label', 'play video');
+                            btn.classList.remove('playing');
+                          }
+                        });
+                      }, { threshold: 0.1 });
+                      observer.observe(video);
+                      
+                      // Using capture phase and stopPropagation to prevent Apple's script from blocking it
+                      btn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        e.stopImmediatePropagation();
+                        
+                        if (video.paused) { 
+                          video.play(); 
+                          btn.setAttribute('aria-label', 'pause video'); 
+                          btn.classList.add('playing');
+                        } else { 
+                          video.pause(); 
+                          btn.setAttribute('aria-label', 'play video'); 
+                          btn.classList.remove('playing');
+                        }
+                      }, true);
+                    }
+                    if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initAppsBtn); }
+                    else { initAppsBtn(); }
+                  })();
+                </script>
                 <svg data-inline-media-control="PlayProgress" class="play-progress-circle" viewBox="0 0 100 100">
                   <circle class="progress-background" cx="50" cy="50" r="45">
                   </circle>
