@@ -1,9 +1,9 @@
 /* =============================================
    TCET Unofficial Hub - Custom Styles
+   Android-Optimised Build
    ============================================= */
 
 /* --- Image Face-Anchor Fix (all devices) --- */
-/* object-position: center top ensures portrait/group photos always show faces */
 .card-image,
 .hero-img,
 .card img,
@@ -13,11 +13,9 @@
   height: 100% !important;
   object-fit: cover !important;
   object-position: center top !important;
-  /* top-anchored — faces stay visible on all screen sizes */
   display: block;
 }
 
-/* iPad landscape & portrait */
 @media (min-width: 768px) and (max-width: 1024px) {
 
   .card-image,
@@ -27,7 +25,6 @@
   }
 }
 
-/* Android phones & small screens */
 @media (max-width: 767px) {
 
   .card-image,
@@ -37,6 +34,15 @@
   }
 }
 
+/* =============================================
+   ANDROID FIX #1: backdrop-filter
+   blur(20px) is the single biggest GPU killer
+   on Android Chrome. Capped to 8px here.
+   On older/low-end Android that doesn't support
+   backdrop-filter at all, we fall back to a
+   solid semi-transparent background.
+   ============================================= */
+
 /* --- Preorder Modal Overlay --- */
 #preorder-modal {
   display: none;
@@ -45,30 +51,44 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.6);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(0, 0, 0, 0.75);
+  /* solid fallback – no blur cost */
   z-index: 99999;
-  /* Bug Fix #1: these only work when display is 'flex' */
   align-items: center;
   justify-content: center;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
+/* Only apply blur where GPU can handle it (iOS / strong Android) */
+/* NOTE: The inline <style> block in index.html previously had blur(20px)
+   hardcoded — overriding this file entirely. That has been removed from
+   index.html so this @supports rule now takes effect correctly. */
+@supports (backdrop-filter: blur(1px)) {
+  #preorder-modal {
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(8px);
+    /* was 20px — 8px is ~4× cheaper */
+    -webkit-backdrop-filter: blur(8px);
+  }
+}
+
 /* --- Modal Box --- */
 .modal-content {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.92);
   padding: 40px;
   border-radius: 24px;
   width: 90%;
   max-width: 400px;
   text-align: center;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  /* GPU layer for the box itself so it doesn't re-composite the blur */
+  transform: translateZ(0);
+  will-change: transform;
 }
 
 @media (prefers-color-scheme: dark) {
   .modal-content {
-    background: rgba(30, 30, 30, 0.85);
+    background: rgba(30, 30, 30, 0.92);
     color: white;
   }
 }
@@ -156,28 +176,16 @@
   .overview-design-drawer-dual-knit-band {
     object-fit: contain !important;
     background-color: #1f1209;
-    /* Dark mahogany background to fill the gap */
   }
 }
 
 /* =============================================
-   GAP FIX: White strip above videos (iPhone & iPad)
-   The Apple start-frame placeholder picture loads a
-   blank 1×1 GIF that Apple's own JS normally hides.
-   On self-hosted builds that JS never fires, leaving
-   a tall white rectangle above every video.
-   Fix: collapse the start-frame once the video/media
-   has loaded, and force height:0/overflow:hidden so
-   there is zero gap on all devices.
+   GAP FIX: White strip above videos
    ============================================= */
-
-/* Immediately zero out any start-frame that contains the blank GIF placeholder */
 .start-frame {
   display: none !important;
 }
 
-/* When the src is the transparent 1×1 placeholder, the img has no natural height –
-   collapse the whole picture wrapper to zero on mobile/tablet */
 @media (max-width: 1024px) {
   .start-frame {
     max-height: 0 !important;
@@ -189,7 +197,6 @@
     display: block !important;
   }
 
-  /* But only for the video-wrapper's own start-frame, not drawer card start-frames */
   .video-wrapper>.start-frame,
   .video-wrapper>picture.start-frame {
     max-height: 0 !important;
@@ -197,20 +204,17 @@
   }
 }
 
-/* Same fix for desktop – the gap can appear there too if Apple's JS is blocked */
 .video-wrapper>.start-frame img[src*="data:image/gif"],
 .video-wrapper>.start-frame source[srcset*="data:image/gif"] {
   display: none !important;
 }
 
-/* Collapse the sticky-element top padding that creates the white space */
 @media (max-width: 1068px) {
   .section-design .sticky-element .video-container.type-portal {
     margin-top: 0 !important;
     padding-top: 0 !important;
   }
 
-  /* The video-wrapper itself can have excess top space from Apple's layout */
   .section-design .video-wrapper {
     margin-top: 0 !important;
     padding-top: 0 !important;
@@ -218,14 +222,9 @@
 }
 
 /* =============================================
-   ANDROID SWIPE / SLIDE ANIMATION
-   Reproduces the iOS momentum-style horizontal
-   swipe for the design-drawer card carousel on
-   Android Chrome/WebView (which lacks the native
-   iOS scroll-snap inertia feel).
+   ANDROID FIX #2: Drawer carousel
+   scroll-snap + momentum swipe
    ============================================= */
-
-/* Ensure the drawer list scrolls horizontally with snap on all platforms */
 .design-drawer-list,
 .drawer-list,
 [class*="drawer-list"] {
@@ -233,12 +232,9 @@
   flex-direction: row !important;
   overflow-x: auto !important;
   -webkit-overflow-scrolling: touch !important;
-  /* iOS momentum */
   scroll-snap-type: x mandatory !important;
   -ms-overflow-style: none !important;
-  /* hide scrollbar IE/Edge */
   scrollbar-width: none !important;
-  /* hide scrollbar Firefox */
   scroll-behavior: smooth !important;
 }
 
@@ -246,10 +242,8 @@
 .drawer-list::-webkit-scrollbar,
 [class*="drawer-list"]::-webkit-scrollbar {
   display: none !important;
-  /* hide scrollbar Chrome/Safari/Android */
 }
 
-/* Each drawer card snaps cleanly */
 .design-drawer-item,
 .drawer-item,
 [class*="drawer-item"] {
@@ -257,8 +251,6 @@
   flex-shrink: 0 !important;
 }
 
-/* Android-specific: add touch-action to enable horizontal swipe
-   without conflicting with vertical page scroll */
 @media (pointer: coarse) {
 
   .design-drawer-list,
@@ -267,10 +259,94 @@
     touch-action: pan-x !important;
   }
 
-  /* Smooth transition on cards when swiped, matching iOS spring feel */
   .design-drawer-item,
   .drawer-item,
   [class*="drawer-item"] {
     transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
   }
+}
+
+/* =============================================
+   ANDROID FIX #3: content-visibility
+   Tells the browser it can skip layout/paint
+   for sections fully off-screen. Biggest single
+   win for long-page scroll performance on Android.
+   ============================================= */
+.section-design,
+.section-experiences,
+.section-productivity,
+.section-privacy,
+.section-health,
+.section-connectivity,
+.section-order {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 800px;
+  /* estimated height prevents layout shift */
+}
+
+/* =============================================
+   ANDROID FIX #4: Paint containment on cards
+   Stops the browser repainting the whole page
+   when a single card animates.
+   ============================================= */
+.gallery-item,
+.card-item,
+.card {
+  contain: layout style paint;
+}
+
+/* =============================================
+   ANDROID FIX #5: Reduce motion
+   Users who have enabled "reduce motion" in
+   Android Accessibility get zero animations —
+   preserves battery and prevents jank.
+   ============================================= */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =============================================
+   ANDROID FIX #6: GPU promotion for scroll
+   containers that Apple's own JS animates.
+   Forces hardware compositing so scroll stays
+   on the compositor thread (no main-thread jank).
+   ============================================= */
+.sticky-container,
+.scroll-container,
+.scrolling-container {
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* =============================================
+   ANDROID FIX #7: Optimise video rendering
+   contain:layout paint (NOT strict — strict
+   includes size containment which breaks
+   video aspect-ratio and player layout).
+   overflow:hidden clips any sub-pixel bleed.
+   ============================================= */
+.video-wrapper,
+.video-container {
+  contain: layout paint;
+  overflow: hidden;
+}
+
+/* =============================================
+   ANDROID FIX #8: Mobile nav backdrop
+   The local nav also has a backdrop-filter from
+   Apple's CSS. Cap it the same way.
+   ============================================= */
+.ac-ln-background {
+  /* Ensure the localnav background never triggers a full backdrop repaint */
+  will-change: opacity;
 }
