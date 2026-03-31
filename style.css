@@ -350,3 +350,14 @@
   /* Ensure the localnav background never triggers a full backdrop repaint */
   will-change: opacity;
 }
+
+/* =============================================
+   ANDROID FIX #9: Pause inactive animations
+   Freezes CSS animations and transitions for off-screen
+   sections to dramatically improve scroll performance.
+   ============================================= */
+.animations-paused,
+.animations-paused * {
+  animation-play-state: paused !important;
+  /* Note: avoid overriding 'transition' here, as it can break GSAP layout setups */
+}
