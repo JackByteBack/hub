@@ -61,20 +61,9 @@
   <link rel="stylesheet" href="https://www.apple.com/v/apple-vision-pro/j/built/styles/overview.built.css"
     type="text/css" />
   <script src="https://www.apple.com/v/apple-vision-pro/j/built/scripts/head.built.js" type="text/javascript"
-    charset="utf-8" defer>
+    charset="utf-8">
     </script>
   <style>
-    /* Android scroll performance */
-    .scrolling-container {
-      -webkit-overflow-scrolling: touch;
-      scroll-behavior: auto; /* 'smooth' is expensive on Android */
-      overscroll-behavior: contain;
-    }
-
-    /* Prevent layout thrash on card images */
-    .card-image, .hero-img, .portal-video {
-      contain: layout style;
-    }
     .highlight {
       background: linear-gradient(90deg, #007aff, #ff2d55);
       -webkit-background-clip: text;
@@ -135,107 +124,6 @@
       }
     }
   </style>
-  <script>
-  /* ── Android Performance Patch ── */
-  (function () {
-    var isAndroid = /Android/i.test(navigator.userAgent);
-
-    /* 1. Stop ALL videos from autoplaying until they're in view */
-    function lazyVideos() {
-      document.querySelectorAll('video[autoplay]').forEach(function (v) {
-        v.removeAttribute('autoplay');
-        v.setAttribute('preload', 'none');   /* kills network requests */
-        v.pause();
-
-        var obs = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) {
-              v.setAttribute('preload', 'metadata');
-              v.play().catch(function () {}); /* silent fail if blocked */
-              obs.unobserve(v);
-            } else {
-              v.pause();   /* pause when scrolled out to save CPU/RAM */
-            }
-          });
-        }, { threshold: 0.25 });
-        obs.observe(v);
-      });
-    }
-
-    /* 2. Lazy-load all images that are missing the attribute */
-    function lazyImages() {
-      document.querySelectorAll('img:not([loading])').forEach(function (img) {
-        /* skip LCP hero (fetchpriority=high) */
-        if (img.getAttribute('fetchpriority') === 'high') return;
-        img.setAttribute('loading', 'lazy');
-        img.setAttribute('decoding', 'async');
-      });
-    }
-
-    /* 3. GPU-hint scrolling containers */
-    function gpuHints() {
-      ['.scrolling-container', '.video-wrapper', '.portal-video',
-       '.hero-hardware', '.card-image'].forEach(function (sel) {
-        document.querySelectorAll(sel).forEach(function (el) {
-          el.style.willChange    = 'transform';
-          el.style.transform     = 'translateZ(0)';  /* force own compositor layer */
-          el.style.backfaceVisibility = 'hidden';
-        });
-      });
-    }
-
-    /* 4. On Android: reduce motion & kill heavy CSS animations */
-    function reduceMotion() {
-      if (!isAndroid) return;
-      var style = document.createElement('style');
-      style.textContent = [
-        '@media (max-width: 767px) {',
-        '  *, *::before, *::after {',
-        '    animation-duration: 0.01ms !important;',
-        '    animation-iteration-count: 1 !important;',
-        '    transition-duration: 0.01ms !important;',
-        '  }',
-        '  .portal-video, .hero-img {',
-        '    will-change: auto;',         /* prevent over-promotion on low RAM */
-        '  }',
-        '}'
-      ].join('\n');
-      document.head.appendChild(style);
-    }
-
-    /* 5. Make scroll listeners passive (fixes Chrome "non-passive event" warning) */
-    function passiveScroll() {
-      var orig = EventTarget.prototype.addEventListener;
-      EventTarget.prototype.addEventListener = function (type, fn, opts) {
-        if (type === 'scroll' || type === 'touchstart' || type === 'touchmove') {
-          if (typeof opts === 'boolean' || opts === undefined) {
-            opts = { passive: true, capture: !!opts };
-          } else if (typeof opts === 'object' && opts.passive === undefined) {
-            opts.passive = true;
-          }
-        }
-        return orig.call(this, type, fn, opts);
-      };
-    }
-
-    /* Run everything after DOM is ready */
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', function () {
-        passiveScroll(); /* must be first */
-        lazyVideos();
-        lazyImages();
-        gpuHints();
-        reduceMotion();
-      });
-    } else {
-      passiveScroll();
-      lazyVideos();
-      lazyImages();
-      gpuHints();
-      reduceMotion();
-    }
-  })();
-  </script>
 </head>
 
 <body class="page-overview " data-component-list="FocusManager PageStateManager LocalnavThemeManager GLGradient">
