@@ -4,89 +4,92 @@
    ============================================= */
 
 /* =============================================
-   ANDROID FIX E: Override inline video.play()
-   The entertainment section has an inline script
-   that calls video.play() unconditionally on
-   DOMContentLoaded — no viewport check, no
-   IntersectionObserver. On Android this starts
-   decoding a large MP4 before the user scrolls
-   anywhere near it, causing immediate jank.
-   We patch it here by wrapping play() with a
-   viewport check BEFORE the inline script runs
-   (script.js loads before main content).
+   ANDROID FIX A & E: Centralized Scroll-Driven Video Manager
+   - Ensures only ONE video plays at a time
+   - Auto-plays when entering viewport
+   - Pauses immediately when leaving viewport (no background playing)
+   - Overrides native play() to prevent GSAP/inline scripts from bypassing
    ============================================= */
-(function patchInlineVideoPlay() {
+(function initVideoManager() {
   var _nativePlay = HTMLVideoElement.prototype.play;
-
-  // Single shared observer — reused across all patched play() calls
-  var _playObserver = null;
-
-  function getObserver() {
-    if (_playObserver) return _playObserver;
-    _playObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          _nativePlay.call(entry.target).catch(function () { });
-          _playObserver.unobserve(entry.target);
+  var _nativePause = HTMLVideoElement.prototype.pause;
+  
+  var activeVideo = null;
+  
+  var viewportObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var video = entry.target;
+      
+      if (entry.isIntersecting) {
+        // Pause previously active video if it's different (only ONE plays)
+        if (activeVideo && activeVideo !== video) {
+          _nativePause.call(activeVideo);
         }
-      });
-    }, { threshold: 0.2 });
-    return _playObserver;
-  }
+        activeVideo = video;
+        // Play current video safely
+        var playPromise = _nativePlay.call(video);
+        if (playPromise !== undefined) {
+          playPromise.catch(function () {});
+        }
+      } else {
+        // Immediately pause when leaving viewport
+        if (!video.paused) {
+          _nativePause.call(video);
+        }
+        if (activeVideo === video) {
+          activeVideo = null;
+        }
+      }
+    });
+  }, { 
+    threshold: 0.1,
+    rootMargin: "0px 0px"
+  });
 
+  // Intercept all programmatic play() calls (e.g., from GSAP or Apple scripts)
   HTMLVideoElement.prototype.play = function () {
     var video = this;
-    // If already in viewport — play immediately (normal behaviour)
     var rect = video.getBoundingClientRect();
     var inViewport = rect.top < window.innerHeight && rect.bottom > 0;
+    
     if (inViewport) {
+      if (activeVideo && activeVideo !== video) {
+        _nativePause.call(activeVideo);
+      }
+      activeVideo = video;
       return _nativePlay.call(video);
     }
-    // Otherwise — defer to IntersectionObserver
-    getObserver().observe(video);
-    // Return a resolved promise so callers don't throw on .catch()
+    
+    // If not in viewport, defer playing to the IntersectionObserver
+    viewportObserver.observe(video);
     return Promise.resolve();
   };
-})();
 
-/* =============================================
-   ANDROID FIX A: Video viewport observer
-   Pauses every autoplaying video the moment
-   it leaves the viewport; resumes at 30 %.
-   ============================================= */
-(function initVideoObserver() {
-  function observeVideos() {
+  function setupVideos() {
     var videos = document.querySelectorAll('video');
-    if (!videos.length) return;
-
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        var video = entry.target;
-        if (entry.isIntersecting) {
-          if (video.dataset.autoplayPaused) {
-            video.play().catch(function () { });
-            delete video.dataset.autoplayPaused;
-          }
-        } else {
-          if (!video.paused) {
-            video.pause();
-            video.dataset.autoplayPaused = '1';
-          }
-        }
-      });
-    }, { threshold: 0.3 });
-
     videos.forEach(function (video) {
-      if (video.hasAttribute('autoplay') || video.hasAttribute('loop')) {
-        observer.observe(video);
+      // GPU-accelerated rendering mapping 
+      video.style.transform = 'translateZ(0)';
+      video.style.willChange = 'transform, opacity';
+      
+      // Stop native autoplay behavior
+      if (video.hasAttribute('autoplay')) {
+        video.removeAttribute('autoplay');
       }
+      
+      // Enforce lazy loading for all but the hero video
+      if (!video.closest('.section-hero')) {
+        video.preload = 'none';
+      }
+      
+      viewportObserver.observe(video);
     });
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', observeVideos);
+    document.addEventListener('DOMContentLoaded', setupVideos);
   } else {
-    observeVideos();
+    setupVideos();
   }
 })();
 
@@ -129,26 +132,46 @@
 })();
 
 /* =============================================
-   ANDROID FIX C: Release will-change after
-   Apple's scroll animations complete.
-   Too many compositor layers = MORE lag, not less.
-   We scan for animated elements and clean them up
-   after the animation / transition ends.
+   ANDROID FIX C: Strict Section Animation Manager
+   - Freezes off-screen animations immediately
+   - Limits active animations to what matters
+   - Improves Android GPU performance
    ============================================= */
-(function cleanupWillChange() {
-  document.addEventListener('DOMContentLoaded', function () {
-    var animated = document.querySelectorAll(
-      '.section-hero *, .section-foundation *, .section-design *'
-    );
-    animated.forEach(function (el) {
-      el.addEventListener('animationend', function () {
-        el.style.willChange = 'auto';
-      }, { once: true, passive: true });
-      el.addEventListener('transitionend', function () {
-        el.style.willChange = 'auto';
-      }, { once: true, passive: true });
+(function initSectionManager() {
+  function observeSections() {
+    var sections = document.querySelectorAll('section, [class*="section-"]');
+    if (!sections.length) return;
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove('animations-paused');
+        } else {
+          entry.target.classList.add('animations-paused');
+        }
+      });
+    }, { threshold: 0.0, rootMargin: "200px 0px" });
+
+    sections.forEach(function (section) {
+      observer.observe(section);
+      if (!section.classList.contains('animations-paused')) {
+        section.classList.add('animations-paused');
+      }
     });
-  });
+    
+    // Release will-change on animated elements to free up memory
+    var animated = document.querySelectorAll('.section-hero *, .section-foundation *, .section-design *');
+    animated.forEach(function (el) {
+      el.addEventListener('animationend', function () { el.style.willChange = 'auto'; }, { once: true, passive: true });
+      el.addEventListener('transitionend', function () { el.style.willChange = 'auto'; }, { once: true, passive: true });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', observeSections);
+  } else {
+    observeSections();
+  }
 })();
 
 /* =============================================
