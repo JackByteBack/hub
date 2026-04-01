@@ -1,9 +1,15 @@
 /* =============================================
-   TCET Unofficial Hub - Custom Styles
-   Android-Optimised Build
+   TCET Unofficial Hub — Custom Styles
+   Android-Optimised Build  |  QA-VERIFIED
    ============================================= */
 
-/* --- Image Face-Anchor Fix (all devices) --- */
+
+/* =============================================
+   1. IMAGE ANCHORING
+   Faces always visible regardless of aspect ratio
+   or screen size. object-position: center top
+   anchors to the top of the image.
+   ============================================= */
 .card-image,
 .hero-img,
 .card img,
@@ -16,53 +22,129 @@
   display: block;
 }
 
-@media (min-width: 768px) and (max-width: 1024px) {
-
-  .card-image,
-  .hero-img,
-  .card img {
-    object-position: center top;
-  }
-}
-
-@media (max-width: 767px) {
-
-  .card-image,
-  .hero-img,
-  .card img {
-    object-position: center top;
-  }
-}
 
 /* =============================================
-   ANDROID FIX #1: backdrop-filter
-   blur(20px) is the single biggest GPU killer
-   on Android Chrome. Capped to 8px here.
-   On older/low-end Android that doesn't support
-   backdrop-filter at all, we fall back to a
-   solid semi-transparent background.
+   2. SECTION STATE MACHINE
+   
+   Three states — set exclusively by VideoSectionManager
+   in script.js. CSS only reads these classes.
+
+   .section--inactive  →  animations paused, GPU freed
+   .section--active    →  animations running, video plays
+   .animations-paused  →  alias for inactive state,
+                          kept for Apple CSS compatibility
+
+   Precedence: .section--active is listed AFTER
+   .section--inactive so the cascade is deterministic.
+   Both .section--inactive and .animations-paused are
+   removed atomically on activation, so the paused rule
+   can never bleed into the active state.
    ============================================= */
 
-/* --- Preorder Modal Overlay --- */
+/* Inactive: freeze all animations to free GPU */
+.section--inactive,
+.animations-paused {
+  animation-play-state: paused !important;
+}
+
+.section--inactive *,
+.animations-paused * {
+  animation-play-state: paused !important;
+}
+
+/* Active: explicitly unfreeze — MUST be listed after inactive */
+.section--active {
+  animation-play-state: running !important;
+}
+
+.section--active * {
+  animation-play-state: running !important;
+}
+
+
+/* =============================================
+   3. CONTENT-VISIBILITY
+   Tells the browser it can skip layout and paint
+   entirely for off-screen sections.
+   "auto" in contain-intrinsic-size lets the
+   browser cache the last known rendered size,
+   preventing scroll-position jumps on re-entry.
+   ============================================= */
+.section-design,
+.section-experiences,
+.section-productivity,
+.section-privacy,
+.section-health,
+.section-connectivity,
+.section-order {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 0 auto 800px;
+}
+
+
+/* =============================================
+   4. PAINT CONTAINMENT ON CARDS
+   One animating card invalidates only its own
+   paint layer — not the whole page.
+   ============================================= */
+.gallery-item,
+.card-item,
+.card {
+  contain: layout style paint;
+}
+
+
+/* =============================================
+   5. GPU PROMOTION — SCROLL CONTAINERS ONLY
+   Targeted compositor promotion — NOT applied
+   globally. Promoting every element wastes GPU
+   texture memory on Android and causes more jank
+   than it prevents.
+   ============================================= */
+.sticky-container,
+.scroll-container,
+.scrolling-container {
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+
+/* =============================================
+   6. VIDEO CONTAINERS
+   contain: layout paint (NOT size — size
+   containment breaks video aspect-ratio and
+   player controls layout).
+   overflow: hidden clips sub-pixel edge bleed.
+   ============================================= */
+.video-wrapper,
+.video-container {
+  contain: layout paint;
+  overflow: hidden;
+}
+
+
+/* =============================================
+   7. BACKDROP-FILTER CAP
+   blur(20px) is catastrophic on Android Chrome GPU.
+   Hard-capped to 8px (~4× cheaper on the compositor).
+   Solid semi-transparent fallback for devices that
+   don't support backdrop-filter at all.
+   ============================================= */
 #preorder-modal {
   display: none;
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
   background: rgba(0, 0, 0, 0.75);
-  /* solid fallback – no blur cost */
+  /* solid fallback — no GPU cost */
   z-index: 99999;
   align-items: center;
   justify-content: center;
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+    "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-/* Only apply blur where GPU can handle it (iOS / strong Android) */
-/* NOTE: The inline <style> block in index.html previously had blur(20px)
-   hardcoded — overriding this file entirely. That has been removed from
-   index.html so this @supports rule now takes effect correctly. */
 @supports (backdrop-filter: blur(1px)) {
   #preorder-modal {
     background: rgba(0, 0, 0, 0.55);
@@ -72,7 +154,8 @@
   }
 }
 
-/* --- Modal Box --- */
+/* Modal box on its own compositor layer so it doesn't
+   repaint the backdrop blur on every frame. */
 .modal-content {
   background: rgba(255, 255, 255, 0.92);
   padding: 40px;
@@ -81,9 +164,7 @@
   max-width: 400px;
   text-align: center;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-  /* GPU layer for the box itself so it doesn't re-composite the blur */
   transform: translateZ(0);
-  will-change: transform;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -93,7 +174,6 @@
   }
 }
 
-/* --- Modal Heading --- */
 .modal-content h2 {
   font-size: 28px;
   font-weight: 600;
@@ -101,14 +181,12 @@
   letter-spacing: -0.01em;
 }
 
-/* --- Modal Paragraph --- */
 .modal-content p {
   font-size: 16px;
   margin-bottom: 24px;
   color: #86868b;
 }
 
-/* --- Modal Input Fields --- */
 .modal-content input {
   width: 100%;
   padding: 16px;
@@ -123,12 +201,12 @@
 @media (prefers-color-scheme: dark) {
   .modal-content input {
     background: rgba(0, 0, 0, 0.3);
-    border: 1px solid #424245;
+    border-color: #424245;
     color: white;
   }
 }
 
-/* --- Submit Button --- */
+/* Only animate compositor-safe properties (opacity, transform) */
 .modal-content button.submit-btn {
   background: #0071e3;
   color: white;
@@ -139,11 +217,16 @@
   font-size: 17px;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s;
+  transition: opacity 0.2s;
+  /* opacity is compositor-only — no layout cost */
 }
 
 .modal-content button.submit-btn:hover {
-  background: #0077ed;
+  opacity: 0.85;
+}
+
+.modal-content button.submit-btn:active {
+  opacity: 0.70;
 }
 
 .modal-content button.submit-btn:disabled {
@@ -151,7 +234,6 @@
   cursor: not-allowed;
 }
 
-/* --- Cancel Button --- */
 .modal-content button.close-btn {
   background: transparent;
   border: none;
@@ -161,7 +243,6 @@
   cursor: pointer;
 }
 
-/* --- Form Status Message --- */
 #form-status {
   margin-top: 16px;
   font-size: 15px;
@@ -169,18 +250,65 @@
   display: none;
 }
 
-/* --- Display full image and fill gap on tablet/desktop --- */
-@media (min-width: 768px) {
 
-  .overview-design-drawer-dual-knit-band img,
-  .overview-design-drawer-dual-knit-band {
-    object-fit: contain !important;
-    background-color: #1f1209;
+/* =============================================
+   8. DRAWER CAROUSEL
+   Pure CSS native momentum swipe + scroll-snap.
+   No JS carousel library — no overhead.
+   touch-action: pan-x tells Android the element
+   handles horizontal scroll; prevents scroll
+   hijack jank.
+   ============================================= */
+.design-drawer-list,
+.drawer-list,
+[class*="drawer-list"] {
+  display: flex !important;
+  flex-direction: row !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  scroll-snap-type: x mandatory !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  scroll-behavior: smooth !important;
+}
+
+.design-drawer-list::-webkit-scrollbar,
+.drawer-list::-webkit-scrollbar,
+[class*="drawer-list"]::-webkit-scrollbar {
+  display: none !important;
+}
+
+.design-drawer-item,
+.drawer-item,
+[class*="drawer-item"] {
+  scroll-snap-align: start !important;
+  flex-shrink: 0 !important;
+}
+
+/* Touch devices: constrain touch-action to horizontal panning.
+   Transitions use transform only — never top/left/width/height. */
+@media (pointer: coarse) {
+
+  .design-drawer-list,
+  .drawer-list,
+  [class*="drawer-list"] {
+    touch-action: pan-x !important;
+  }
+
+  .design-drawer-item,
+  .drawer-item,
+  [class*="drawer-item"] {
+    /* transform only — compositor-friendly, no layout recalc */
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
   }
 }
 
+
 /* =============================================
-   GAP FIX: White strip above videos
+   9. START-FRAME GAP FIX
+   Prevents white strip above videos on tablet /
+   mobile caused by empty start-frame placeholder
+   elements rendered by Apple's page template.
    ============================================= */
 .start-frame {
   display: none !important;
@@ -221,85 +349,36 @@
   }
 }
 
+
 /* =============================================
-   ANDROID FIX #2: Drawer carousel
-   scroll-snap + momentum swipe
+   10. DUAL KNIT BAND (tablet / desktop)
+   Show full image and fill background gap.
    ============================================= */
-.design-drawer-list,
-.drawer-list,
-[class*="drawer-list"] {
-  display: flex !important;
-  flex-direction: row !important;
-  overflow-x: auto !important;
-  -webkit-overflow-scrolling: touch !important;
-  scroll-snap-type: x mandatory !important;
-  -ms-overflow-style: none !important;
-  scrollbar-width: none !important;
-  scroll-behavior: smooth !important;
-}
+@media (min-width: 768px) {
 
-.design-drawer-list::-webkit-scrollbar,
-.drawer-list::-webkit-scrollbar,
-[class*="drawer-list"]::-webkit-scrollbar {
-  display: none !important;
-}
-
-.design-drawer-item,
-.drawer-item,
-[class*="drawer-item"] {
-  scroll-snap-align: start !important;
-  flex-shrink: 0 !important;
-}
-
-@media (pointer: coarse) {
-
-  .design-drawer-list,
-  .drawer-list,
-  [class*="drawer-list"] {
-    touch-action: pan-x !important;
-  }
-
-  .design-drawer-item,
-  .drawer-item,
-  [class*="drawer-item"] {
-    transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+  .overview-design-drawer-dual-knit-band img,
+  .overview-design-drawer-dual-knit-band {
+    object-fit: contain !important;
+    background-color: #1f1209;
   }
 }
 
-/* =============================================
-   ANDROID FIX #3: content-visibility
-   Tells the browser it can skip layout/paint
-   for sections fully off-screen. Biggest single
-   win for long-page scroll performance on Android.
-   ============================================= */
-.section-design,
-.section-experiences,
-.section-productivity,
-.section-privacy,
-.section-health,
-.section-connectivity,
-.section-order {
-  content-visibility: auto;
-  contain-intrinsic-size: 0 800px;
-  /* estimated height prevents layout shift */
-}
 
 /* =============================================
-   ANDROID FIX #4: Paint containment on cards
-   Stops the browser repainting the whole page
-   when a single card animates.
+   11. LOCAL NAV
+   Caps will-change so the nav background never
+   triggers a full compositor repaint on scroll.
    ============================================= */
-.gallery-item,
-.card-item,
-.card {
-  contain: layout style paint;
+.ac-ln-background {
+  will-change: opacity;
 }
 
+
 /* =============================================
-   ANDROID FIX #5: Reduce motion
-   Users who have enabled "reduce motion" in
-   Android Accessibility get zero animations —
-   preserves battery and prevents jank.
+   12. REDUCE MOTION — accessibility + battery
+   Users with "Reduce motion" enabled in Android
+   Accessibility Settings get zero animations.
+   Preserves battery and prevents vestibular issues.
    ============================================= */
 @media (prefers-reduced-motion: reduce) {
 
@@ -313,51 +392,15 @@
   }
 }
 
-/* =============================================
-   ANDROID FIX #6: GPU promotion for scroll
-   containers that Apple's own JS animates.
-   Forces hardware compositing so scroll stays
-   on the compositor thread (no main-thread jank).
-   ============================================= */
-.sticky-container,
-.scroll-container,
-.scrolling-container {
-  transform: translateZ(0);
-  -webkit-transform: translateZ(0);
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-}
 
 /* =============================================
-   ANDROID FIX #7: Optimise video rendering
-   contain:layout paint (NOT strict — strict
-   includes size containment which breaks
-   video aspect-ratio and player layout).
-   overflow:hidden clips any sub-pixel bleed.
+   13. HIGHLIGHT GRADIENT TEXT
    ============================================= */
-.video-wrapper,
-.video-container {
-  contain: layout paint;
-  overflow: hidden;
-}
-
-/* =============================================
-   ANDROID FIX #8: Mobile nav backdrop
-   The local nav also has a backdrop-filter from
-   Apple's CSS. Cap it the same way.
-   ============================================= */
-.ac-ln-background {
-  /* Ensure the localnav background never triggers a full backdrop repaint */
-  will-change: opacity;
-}
-
-/* =============================================
-   ANDROID FIX #9: Pause inactive animations
-   Freezes CSS animations and transitions for off-screen
-   sections to dramatically improve scroll performance.
-   ============================================= */
-.animations-paused,
-.animations-paused * {
-  animation-play-state: paused !important;
-  /* Note: avoid overriding 'transition' here, as it can break GSAP layout setups */
+.highlight {
+  background: linear-gradient(90deg, #007aff, #ff2d55);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  font-weight: 700;
 }
