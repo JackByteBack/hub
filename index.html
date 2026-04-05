@@ -55,6 +55,7 @@
     content="Your one-stop destination for BCA resources, department info, notices, results, and events at TCET." />
   <meta name="twitter:image"
     content="https://res.cloudinary.com/dyl7nsmr6/image/upload/q_auto/f_auto/v1775139161/Firefly-4_yor0hf.png" />
+  <meta name="twitter:site" content="@tcet_hub" />
   <meta property="analytics-track" content="apple vision pro - overview" />
   <meta property="analytics-s-channel" content="applevisionpro" />
   <meta property="analytics-s-bucket-0" content="applestoreww" />
@@ -124,52 +125,6 @@
       .portal-video,
       .video-wrapper video {
         object-position: center top !important;
-      }
-    }
-
-    /* iPhone / Android / Small Screen Optimizations (≤734px) */
-    @media (max-width: 734px) {
-
-      /* Fill the screen perfectly regardless of address bar status on mobile */
-      .portal-layout,
-      .sticky-element,
-      .video-container {
-        height: 100dvh !important;
-        min-height: 100dvh !important;
-      }
-
-      /* Focus on portrait content: centered horizontally, anchored to top for faces */
-      .portal-video,
-      .video-wrapper video {
-        object-fit: cover !important;
-        object-position: center top !important;
-        height: 100% !important;
-        width: 100% !important;
-      }
-
-      /* Hide redundant play circle on scroll-driven mobile view */
-      .inline-media-ui {
-        display: none !important;
-      }
-
-      /* Refine the attribution text (Feel every moment...) for mobile */
-      .video-attribution-wrapper {
-        position: absolute;
-        bottom: 30px;
-        left: 0;
-        right: 0;
-        z-index: 10;
-        padding: 0 40px;
-        text-align: center;
-        width: 100%;
-        box-sizing: border-box;
-      }
-
-      .typography-video-attribution {
-        font-size: 14px !important;
-        line-height: 1.2 !important;
-        color: rgba(255, 255, 255, 0.9) !important;
-        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
       }
     }
   </style>
@@ -4963,27 +4918,20 @@
   <!--/main-->
 
   <script type="application/ld+json">
-      {
-			&#34;@context&#34;: &#34;http://schema.org&#34;,
-			&#34;@type&#34;: &#34;Product&#34;,
-			&#34;@id&#34;: &#34;https://www.apple.com/apple-vision-pro/#product&#34;,
-			&#34;manufacturer&#34;: {
-				&#34;@id&#34;: &#34;https://www.apple.com/#organization&#34;
-			},
-			&#34;name&#34;: &#34;TCET Hub&#34;,
-			&#34;description&#34;: &#34;Featuring the new powerful M5 chip and comfortable Dual Knit Band, TCET Hub seamlessly brings everything you need into  one place.&#34;,
-			&#34;url&#34;: &#34;https://www.apple.com/apple-vision-pro/&#34;,
-			&#34;mainEntityOfPage&#34;: &#34;https://www.apple.com/apple-vision-pro/&#34;,
-			&#34;image&#34;: &#34;https://www.apple.com/v/apple-vision-pro/j/images/meta/apple-vision-pro-us__f28gp8ey4vam_og.png&#34;,
-			&#34;potentialAction&#34;: {
-				&#34;@type&#34;: &#34;BuyAction&#34;,
-				&#34;seller&#34;: {
-					&#34;@id&#34;: &#34;https://www.apple.com/#organization&#34;
-				},
-				&#34;url&#34;: [&#34;https://www.apple.com/us/shop/goto/buy_vision/apple_vision_pro&#34;]
-			}
-		}
-    </script>
+    {
+      "@context": "http://schema.org",
+      "@type": "WebSite",
+      "@id": "https://tcet-hub.vercel.app/#website-inline",
+      "name": "TCET Unofficial Hub",
+      "description": "TCET Hub seamlessly brings all BCA student resources — notices, results, events, and more — into one place.",
+      "url": "https://tcet-hub.vercel.app/",
+      "mainEntityOfPage": "https://tcet-hub.vercel.app/",
+      "image": "https://res.cloudinary.com/dyl7nsmr6/image/upload/q_auto/f_auto/v1775139161/Firefly-4_yor0hf.png",
+      "publisher": {
+        "@id": "https://tcet-hub.vercel.app/#organization"
+      }
+    }
+  </script>
   <script src="js/main.built.js" type="text/javascript"
     charset="utf-8" defer>
     </script>
@@ -5816,6 +5764,47 @@
         });
       }
     })();
+  </script>
+
+  <!-- JSON-LD: Organization schema (matches Apple's footer structured data pattern) -->
+  <script type="application/ld+json">
+    {
+      "@context": "http://schema.org",
+      "@id": "https://tcet-hub.vercel.app/#organization",
+      "@type": "Organization",
+      "name": "TCET Unofficial Hub",
+      "url": "https://tcet-hub.vercel.app/",
+      "logo": "https://res.cloudinary.com/dyl7nsmr6/image/upload/q_auto/f_auto/v1775139157/logo_cdm13l.png",
+      "description": "TCET Unofficial Hub — a student-built portal for BCA students at Thakur College of Engineering and Technology, Mumbai.",
+      "sameAs": [
+        "https://github.com/JackByteBack/Unofficial-TCET-Hub"
+      ]
+    }
+  </script>
+
+  <!-- JSON-LD: WebSite schema (matches Apple's Product schema pattern, adapted for a student portal) -->
+  <script type="application/ld+json">
+    {
+      "@context": "http://schema.org",
+      "@type": "WebSite",
+      "@id": "https://tcet-hub.vercel.app/#website",
+      "name": "TCET Unofficial Hub",
+      "url": "https://tcet-hub.vercel.app/",
+      "description": "Your one-stop destination for BCA resources, department info, notices, results, and events at TCET. Built by a student, for students.",
+      "publisher": {
+        "@id": "https://tcet-hub.vercel.app/#organization"
+      },
+      "mainEntityOfPage": "https://tcet-hub.vercel.app/",
+      "image": "https://res.cloudinary.com/dyl7nsmr6/image/upload/q_auto/f_auto/v1775139161/Firefly-4_yor0hf.png",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://tcet-hub.vercel.app/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
   </script>
 </body>
 
