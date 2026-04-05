@@ -126,6 +126,52 @@
         object-position: center top !important;
       }
     }
+
+    /* iPhone / Android / Small Screen Optimizations (≤734px) */
+    @media (max-width: 734px) {
+
+      /* Fill the screen perfectly regardless of address bar status on mobile */
+      .portal-layout,
+      .sticky-element,
+      .video-container {
+        height: 100dvh !important;
+        min-height: 100dvh !important;
+      }
+
+      /* Focus on portrait content: centered horizontally, anchored to top for faces */
+      .portal-video,
+      .video-wrapper video {
+        object-fit: cover !important;
+        object-position: center top !important;
+        height: 100% !important;
+        width: 100% !important;
+      }
+
+      /* Hide redundant play circle on scroll-driven mobile view */
+      .inline-media-ui {
+        display: none !important;
+      }
+
+      /* Refine the attribution text (Feel every moment...) for mobile */
+      .video-attribution-wrapper {
+        position: absolute;
+        bottom: 30px;
+        left: 0;
+        right: 0;
+        z-index: 10;
+        padding: 0 40px;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      .typography-video-attribution {
+        font-size: 14px !important;
+        line-height: 1.2 !important;
+        color: rgba(255, 255, 255, 0.9) !important;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+      }
+    }
   </style>
 </head>
 
