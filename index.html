@@ -740,14 +740,15 @@
                   alt &gt;
                   &lt;/picture&gt;
                 </noscript>
-                <template class="lazy-video"><video class="portal-video" id="design-video" preload="none" muted="" playsinline="" loop="" autoplay=""
+                <!-- ATF video 1/4: pre-rendered, metadata only, no full buffer -->
+                <video class="portal-video" id="design-video" preload="metadata" muted="" playsinline="" loop="" autoplay=""
                   data-inline-media="" data-inline-media-plugins="PlayPauseButtonDisable, PlayProgress"
                   data-inline-media-pause-on-exit="true" data-inline-media-reset-on-exit="true"
                   aria-label="TCET Hub video" role="img">
                   <source
                     src="https://res.cloudinary.com/dyl7nsmr6/video/upload/q_auto/f_auto/v1775138928/My_project_17_-2_fbrcbc.mp4"
                     type="video/mp4">
-                </video></template>
+                </video>
               </div>
               <div class="inline-media-ui" data-inline-media-controller="design-video">
                 <button class="play-pause-button play-pause-shadow-rm" data-inline-media-control="PlayPause"
@@ -837,7 +838,8 @@
                                 alt &gt;
                                 &lt;/picture&gt;
                               </noscript>
-                              <template class="lazy-video"><video id="card-design-innovation-video" preload="none" muted="" playsinline=""
+                              <!-- ATF video 2/4: pre-rendered, metadata only -->
+                              <video id="card-design-innovation-video" preload="metadata" muted="" playsinline=""
                                 data-inline-media=""
                                 data-inline-media-plugins="ObjectFitFix, AnimLoad, ViewportSourceBaseRes, PlayPauseButtonDisable, PlayProgress"
                                 data-inline-media-basepath="https://www.apple.com/105/media/us/apple-vision-pro/2025/fda8750c-030b-40f2-a0f7-60ba2db6b547/anim/drawer-design-innovation/"
@@ -845,7 +847,7 @@
                                 data-inline-media-pause-on-exit="true" data-inline-media-reset-on-exit="true"
                                 aria-label="TCET Hub rotates from front view to side view, showing the form of the device and Dual Knit Band in detail animation"
                                 role="img">
-                              </video></template>
+                              </video>
                             </div>
                             <div class="inline-media-ui" data-inline-media-controller="card-design-innovation-video">
                               <button class="play-pause-button" disabled="" data-inline-media-control="PlayPause"
@@ -947,7 +949,8 @@
                                 alt &gt;
                                 &lt;/picture&gt;
                               </noscript>
-                              <template class="lazy-video"><video id="card-fit-dial-video" preload="none" muted="" playsinline="" loop=""
+                              <!-- ATF video 3/4: pre-rendered, metadata only -->
+                              <video id="card-fit-dial-video" preload="metadata" muted="" playsinline="" loop=""
                                 data-inline-media=""
                                 data-inline-media-plugins="ObjectFitFix, AnimLoad, ViewportSourceBaseRes, PlayPauseButtonDisable, PlayProgress"
                                 data-inline-media-basepath="https://www.apple.com/105/media/us/apple-vision-pro/2025/fda8750c-030b-40f2-a0f7-60ba2db6b547/anim/drawer-design-headband/"
@@ -955,7 +958,7 @@
                                 data-inline-media-pause-on-exit="true" data-inline-media-reset-on-exit="true"
                                 aria-label="Close-up of fingers adjusting the Fit Dial on the Dual Knit Band, fingers pull out the dial and turn it, the lower back band constricts, fingers turn the Fit Dial and the upper top band constricts animation"
                                 role="img">
-                              </video></template>
+                              </video>
                             </div>
                             <div class="inline-media-ui" data-inline-media-controller="card-fit-dial-video">
                               <button class="play-pause-button" disabled="" data-inline-media-control="PlayPause"
@@ -1044,7 +1047,8 @@
                                 alt &gt;
                                 &lt;/picture&gt;
                               </noscript>
-                              <template class="lazy-video"><video id="card-light-seal-video" preload="none" muted="" playsinline=""
+                              <!-- ATF video 4/4: pre-rendered, metadata only -->
+                              <video id="card-light-seal-video" preload="metadata" muted="" playsinline=""
                                 data-inline-media=""
                                 data-inline-media-plugins="ObjectFitFix, AnimLoad, ViewportSourceBaseRes, PlayPauseButtonDisable, PlayProgress"
                                 data-inline-media-basepath="https://www.apple.com/105/media/us/apple-vision-pro/2025/fda8750c-030b-40f2-a0f7-60ba2db6b547/anim/drawer-design-light-seal/"
@@ -1053,7 +1057,7 @@
                                 data-inline-media-pause-on-exit="true" data-inline-media-reset-on-exit="true"
                                 aria-label="Light Seal magnetically connecting to the aluminum enclosure of TCET Hub animation"
                                 role="img">
-                              </video></template>
+                              </video>
                             </div>
                             <div class="inline-media-ui" data-inline-media-controller="card-light-seal-video">
                               <button class="play-pause-button" disabled="" data-inline-media-control="PlayPause"
@@ -5638,6 +5642,7 @@
         }
       };
 
+      window.ScrollVideoManager = ScrollVideoManager;
       function initVideoObserver() {
         ScrollVideoManager.init();
       }
@@ -5749,38 +5754,107 @@
     })();
   </script>
   <script>
-    (function() {
-      let isRendered = false;
-      const renderVideos = () => {
-        if (isRendered) return;
-        isRendered = true;
-        
-        ['scroll', 'click', 'touchstart', 'mousemove'].forEach(evt => {
-          window.removeEventListener(evt, renderVideos, { passive: true });
-        });
+    /* ─────────────────────────────────────────────────────────────────────────
+     * TCET Hub — Smart Video Lazy-Load Engine  v2
+     *
+     * Strategy:
+     *  • Top 4 videos are already live in the DOM with preload="metadata"
+     *    (above-the-fold, zero-cost: only headers + duration fetched).
+     *  • All remaining videos stay as <template class="lazy-video"> —
+     *    zero DOM, zero network, zero preload until the user interacts.
+     *  • On first interaction (scroll | click | touchstart | touchmove | wheel)
+     *    we drain the template queue one-by-one using a micro-task / rAF
+     *    hybrid pipeline for ms-level first-frame latency:
+     *      1. requestAnimationFrame  → mount the node (layout-safe)
+     *      2. requestAnimationFrame  → set preload="metadata", call load()
+     *      3. setTimeout(next, 16)   → yield a frame so the browser can paint
+     *         before we mount the next video (prevents jank)
+     *  • ScrollVideoManager is re-attached immediately after each mount so
+     *    play/pause on scroll works for every video as soon as it exists.
+     * ──────────────────────────────────────────────────────────────────────── */
+    (function () {
+      'use strict';
 
-        const templates = document.querySelectorAll('template.lazy-video');
-        let i = 0;
-        const loadNextChunk = () => {
-          if (i >= templates.length) return;
-          const tpl = templates[i];
-          const clone = tpl.content.cloneNode(true);
-          tpl.parentNode.insertBefore(clone, tpl);
+      var INTERACTION_EVENTS = ['scroll', 'click', 'touchstart', 'touchmove', 'wheel'];
+      var triggered = false;
+
+      /* ── remove all interaction listeners (called once, on first trigger) ── */
+      function detachTriggers() {
+        INTERACTION_EVENTS.forEach(function (evt) {
+          window.removeEventListener(evt, onFirstInteraction, { passive: true });
+        });
+      }
+
+      /* ── mount one template, hook it into ScrollVideoManager, then yield ── */
+      function mountNext(templates, index) {
+        if (index >= templates.length) return; // queue drained
+
+        var tpl = templates[index];
+        if (!tpl || !tpl.parentNode) {
+          // template was removed externally — skip
+          mountNext(templates, index + 1);
+          return;
+        }
+
+        /* rAF 1: clone + insert (layout-safe, avoids forced-reflow) */
+        requestAnimationFrame(function () {
+          var frag  = tpl.content.cloneNode(true);
+          var vids  = Array.prototype.slice.call(frag.querySelectorAll('video'));
+
+          tpl.parentNode.insertBefore(frag, tpl);
           tpl.remove();
-          i++;
-          
-          if ('requestIdleCallback' in window) {
-            requestIdleCallback(loadNextChunk, { timeout: 200 });
-          } else {
-            setTimeout(loadNextChunk, 50);
-          }
-        };
-        
-        loadNextChunk();
-      };
-      
-      ['scroll', 'click', 'touchstart', 'mousemove'].forEach(evt => {
-        window.addEventListener(evt, renderVideos, { passive: true });
+
+          /* rAF 2: now the nodes are in the real DOM — configure + load */
+          requestAnimationFrame(function () {
+            vids.forEach(function (vid) {
+              /* Only fetch metadata — browser decides buffering */
+              if (vid.preload === 'none' || !vid.preload) {
+                vid.preload = 'metadata';
+              }
+
+              /* Kick the network request immediately for fast first frame */
+              if (typeof vid.load === 'function') vid.load();
+
+              /* Re-register with ScrollVideoManager (play/pause on scroll) */
+              if (window.ScrollVideoManager && window.ScrollVideoManager.observer) {
+                if (!window.ScrollVideoManager.videoNodes.has(vid)) {
+                  window.ScrollVideoManager.videoNodes.set(vid, 0);
+                  window.ScrollVideoManager.observer.observe(vid);
+                }
+              }
+            });
+
+            /* Yield one frame (~16 ms) before mounting the next video.
+             * This keeps the main thread free so the browser can paint
+             * the freshly-mounted video without dropping frames. */
+            setTimeout(function () {
+              mountNext(templates, index + 1);
+            }, 16);
+          });
+        });
+      }
+
+      /* ── called exactly once on any user interaction ── */
+      function onFirstInteraction() {
+        if (triggered) return;
+        triggered = true;
+        detachTriggers();
+
+        /* Snapshot the live NodeList as a plain Array so indices stay stable
+         * even as templates are removed from the DOM during iteration. */
+        var templates = Array.prototype.slice.call(
+          document.querySelectorAll('template.lazy-video')
+        );
+
+        if (!templates.length) return; // nothing left to load
+
+        /* Kick off the sequential ms-level pipeline */
+        mountNext(templates, 0);
+      }
+
+      /* ── attach triggers — passive so scroll never blocks ── */
+      INTERACTION_EVENTS.forEach(function (evt) {
+        window.addEventListener(evt, onFirstInteraction, { passive: true, once: true });
       });
     })();
   </script>
