@@ -2,121 +2,121 @@
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 100;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_ultralight.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_ultralight.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_ultralight.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_ultralight.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 100";
-    src: url("../assets/ac-footer/legacy/appleicons_ultralight.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_ultralight.eot")
 }
 
 @font-face {
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 200;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_thin.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_thin.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_thin.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_thin.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 200";
-    src: url("../assets/ac-footer/legacy/appleicons_thin.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_thin.eot")
 }
 
 @font-face {
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 300;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_thin.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_thin.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_thin.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_thin.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 300";
-    src: url("../assets/ac-footer/legacy/appleicons_thin.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_thin.eot")
 }
 
 @font-face {
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 400;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 400";
-    src: url("../assets/ac-footer/legacy/appleicons_text.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_text.eot")
 }
 
 @font-face {
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 500;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 500";
-    src: url("../assets/ac-footer/legacy/appleicons_text.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_text.eot")
 }
 
 @font-face {
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 600;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 600";
-    src: url("../assets/ac-footer/legacy/appleicons_text.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_text.eot")
 }
 
 @font-face {
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 700;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 700";
-    src: url("../assets/ac-footer/legacy/appleicons_text.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_text.eot")
 }
 
 @font-face {
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 800;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 800";
-    src: url("../assets/ac-footer/legacy/appleicons_text.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_text.eot")
 }
 
 @font-face {
     font-family: "Apple Legacy Chevron";
     font-style: normal;
     font-weight: 900;
-    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype");
+    src: local("\f8ff"), url("../assets/ac-footer/legacy/appleicons_text.woff") format("woff"), url("../assets/ac-footer/legacy/appleicons_text.ttf") format("truetype")
 }
 
 @font-face {
     font-family: "Apple Icons 900";
-    src: url("../assets/ac-footer/legacy/appleicons_text.eot");
+    src: url("../assets/ac-footer/legacy/appleicons_text.eot")
 }
 
 #ac-globalfooter {
-    --gf-focus-color: var(--sk-focus-color, #165EB4);
+    --gf-focus-color: var(--sk-focus-color, #0071e3);
     --gf-focus-color-alt: var(--sk-focus-color-alt, rgb(0, 0, 0));
     --gf-focus-offset: var(--sk-focus-offset, 1px);
-    --gf-focus-offset-container: var(--sk-focus-offset-container, 3px);
+    --gf-focus-offset-container: var(--sk-focus-offset-container, 3px)
 }
 
 #ac-globalfooter {
     font-weight: normal;
     -webkit-text-size-adjust: 100%;
-    text-size-adjust: 100%;
+    text-size-adjust: 100%
 }
 
 #ac-globalfooter,
@@ -130,7 +130,7 @@
     padding: 0;
     float: initial;
     pointer-events: auto;
-    letter-spacing: normal;
+    letter-spacing: normal
 }
 
 #ac-globalfooter *,
@@ -142,7 +142,7 @@
     font-weight: inherit;
     line-height: inherit;
     letter-spacing: inherit;
-    text-align: inherit;
+    text-align: inherit
 }
 
 #ac-globalfooter div,
@@ -156,16 +156,16 @@
 #ac-globalfooter header,
 #ac-globalfooter nav,
 #ac-globalfooter section {
-    display: block;
+    display: block
 }
 
 #ac-globalfooter img {
     border: 0;
-    vertical-align: middle;
+    vertical-align: middle
 }
 
 #ac-globalfooter ul {
-    list-style: none;
+    list-style: none
 }
 
 #ac-globalfooter,
@@ -178,7 +178,7 @@
     font-feature-settings: "kern";
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    text-align: start;
+    text-align: start
 }
 
 #ac-globalfooter:not([dir=rtl]),
@@ -186,51 +186,51 @@
 #ac-globalfooter:not([dir=rtl]) textarea,
 #ac-globalfooter:not([dir=rtl]) select,
 #ac-globalfooter:not([dir=rtl]) button {
-    direction: ltr;
+    direction: ltr
 }
 
 #ac-globalfooter,
 #ac-globalfooter select,
 #ac-globalfooter button {
-    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif
 }
 
 #ac-globalfooter input,
 #ac-globalfooter textarea {
-    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif
 }
 
 #ac-globalfooter sup {
     font-size: .6em;
     vertical-align: top;
     position: relative;
-    bottom: -0.2em;
+    bottom: -0.2em
 }
 
 h1 #ac-globalfooter sup,
 h2 #ac-globalfooter sup,
 h3 #ac-globalfooter sup {
-    font-size: .4em;
+    font-size: .4em
 }
 
 #ac-globalfooter sup a {
     vertical-align: inherit;
-    color: inherit;
+    color: inherit
 }
 
 #ac-globalfooter sup a:hover {
     color: #06c;
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter sub {
     font-size: smaller;
     vertical-align: sub;
-    line-height: 1;
+    line-height: 1
 }
 
-.ac-globalfooter-dark #ac-globalfooter {
-    --gf-focus-color-alt: var(--sk-focus-color-alt, rgb(255, 255, 255));
+ac-globalfooter-dark #ac-globalfooter {
+    --gf-focus-color-alt: var(--sk-focus-color-alt, rgb(255, 255, 255))
 }
 
 #ac-globalfooter :focus-visible {
@@ -238,8 +238,8 @@ h3 #ac-globalfooter sup {
     --sk-focus-color-alt: var(--gf-focus-color-alt);
     --sk-focus-offset: var(--gf-focus-offset);
     --sk-focus-offset-container: var(--gf-focus-offset-container);
-    outline: 2px solid var(--sk-focus-color, #165EB4);
-    outline-offset: var(--sk-focus-offset, 1px);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
+    outline-offset: var(--sk-focus-offset, 1px)
 }
 
 #ac-globalfooter a.ac-gf-block {
@@ -248,57 +248,57 @@ h3 #ac-globalfooter sup {
     box-sizing: border-box;
     display: block;
     cursor: pointer;
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter a.ac-gf-block::before,
 #ac-globalfooter a.ac-gf-block::after {
     content: " ";
-    display: table;
+    display: table
 }
 
 #ac-globalfooter a.ac-gf-block::after {
-    clear: both;
+    clear: both
 }
 
 #ac-globalfooter a.ac-gf-block:hover {
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter .ac-gf-block-link {
     cursor: pointer;
-    color: var(--sk-blocklink-color);
+    color: var(--sk-blocklink-color)
 }
 
 #ac-globalfooter .ac-gf-block-link:hover {
-    text-decoration: underline;
+    text-decoration: underline
 }
 
 #ac-globalfooter a.ac-gf-block-inline {
-    display: inline-block;
+    display: inline-block
 }
 
 #ac-globalfooter a.ac-gf-block-dark {
-    --sk-blocklink-color: rgb(41, 151, 255);
+    --sk-blocklink-color: rgb(41, 151, 255)
 }
 
 #ac-globalfooter .theme-light a.ac-gf-block-dark {
-    --sk-blocklink-color: rgb(41, 151, 255);
+    --sk-blocklink-color: rgb(41, 151, 255)
 }
 
 #ac-globalfooter a.ac-gf-block-light {
-    --sk-blocklink-color: rgb(0, 102, 204);
+    --sk-blocklink-color: rgb(0, 102, 204)
 }
 
 #ac-globalfooter .theme-dark a.ac-gf-block.ac-gf-block-light {
-    --sk-blocklink-color: rgb(0, 102, 204);
+    --sk-blocklink-color: rgb(0, 102, 204)
 }
 
 #ac-globalfooter .ac-gf-icon::before,
 #ac-globalfooter .ac-gf-icon::after,
 #ac-globalfooter .ac-gf-more::before,
 #ac-globalfooter .ac-gf-more::after {
-    font-family: "SF Pro Icons", "Apple Legacy Chevron", "Helvetica", "Arial", sans-serif;
+    font-family: "SF Pro Icons", "Apple Legacy Chevron";
     color: inherit;
     display: inline-block;
     font-style: normal;
@@ -308,35 +308,35 @@ h3 #ac-globalfooter sup {
     text-decoration: underline;
     position: relative;
     z-index: 1;
-    alt: "";
+    alt: ""
 }
 
 #ac-globalfooter .ac-gf-icon::before,
 #ac-globalfooter .ac-gf-icon::after,
 #ac-globalfooter .ac-gf-more::before,
 #ac-globalfooter .ac-gf-more::after {
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter .ac-gf-icon::before,
 #ac-globalfooter .ac-gf-more::before {
-    display: none;
+    display: none
 }
 
 #ac-globalfooter .ac-gf-icon-after::after,
 #ac-globalfooter .ac-gf-more::after {
     padding-inline-start: .24em;
-    top: 0;
+    top: 0
 }
 
 #ac-globalfooter .ac-gf-icon-before::before {
     display: inline-block;
     padding-inline-end: .24em;
-    top: 0;
+    top: 0
 }
 
 #ac-globalfooter .ac-gf-icon-before::after {
-    display: none;
+    display: none
 }
 
 #ac-globalfooter .ac-gf-icon-wrapper .ac-gf-icon,
@@ -344,552 +344,552 @@ h3 #ac-globalfooter sup {
 #ac-globalfooter .ac-gf-icon-wrapper .ac-gf-icon-before::before,
 #ac-globalfooter .ac-gf-icon-wrapper .ac-gf-icon-after::after {
     display: inline;
-    position: static;
+    position: static
 }
 
 #ac-globalfooter .ac-gf-icon-wrapper.ac-gf-icon-clip .ac-gf-icon,
 #ac-globalfooter .ac-gf-icon-wrapper.ac-gf-icon-clip .ac-gf-more:not(.ac-gf-icon-before)::after,
 #ac-globalfooter .ac-gf-icon-wrapper.ac-gf-icon-clip .ac-gf-icon-before::before,
 #ac-globalfooter .ac-gf-icon-wrapper.ac-gf-icon-clip .ac-gf-icon-after::after {
-    position: static;
+    position: static
 }
 
 #ac-globalfooter a.ac-gf-icon-wrapper {
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter a.ac-gf-icon-wrapper:hover .ac-gf-icon-copy {
-    text-decoration: underline;
+    text-decoration: underline
 }
 
 #ac-globalfooter .ac-gf-icon-apple::before,
 #ac-globalfooter .ac-gf-icon-apple::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-applewithoutspace::before,
 #ac-globalfooter .ac-gf-icon-applewithoutspace::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-chevrondown::before,
 #ac-globalfooter .ac-gf-icon-chevrondown::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-chevrondowncircle::before,
 #ac-globalfooter .ac-gf-icon-chevrondowncircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-chevronleft::before,
 #ac-globalfooter .ac-gf-icon-chevronleft::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-chevronleftcircle::before,
 #ac-globalfooter .ac-gf-icon-chevronleftcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-chevronright::before,
 #ac-globalfooter .ac-gf-icon-chevronright::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-chevronrightcircle::before,
 #ac-globalfooter .ac-gf-icon-chevronrightcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-chevronup::before,
 #ac-globalfooter .ac-gf-icon-chevronup::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-chevronupcircle::before,
 #ac-globalfooter .ac-gf-icon-chevronupcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-arrowdowncircle::before,
 #ac-globalfooter .ac-gf-icon-arrowdowncircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-arrowupcircle::before,
 #ac-globalfooter .ac-gf-icon-arrowupcircle::after {
-    content: "􀁶";
+    content: "􀁶"
 }
 
 #ac-globalfooter .ac-gf-icon-external::before,
 #ac-globalfooter .ac-gf-icon-external::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-share::before,
 #ac-globalfooter .ac-gf-icon-share::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-search::before,
 #ac-globalfooter .ac-gf-icon-search::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-arkit::before,
 #ac-globalfooter .ac-gf-icon-arkit::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-playcircle::before,
 #ac-globalfooter .ac-gf-icon-playcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-playsolid::before,
 #ac-globalfooter .ac-gf-icon-playsolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-pausecircle::before,
 #ac-globalfooter .ac-gf-icon-pausecircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-pausesolid::before,
 #ac-globalfooter .ac-gf-icon-pausesolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-stopcircle::before,
 #ac-globalfooter .ac-gf-icon-stopcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-stopsolid::before,
 #ac-globalfooter .ac-gf-icon-stopsolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-replay::before,
 #ac-globalfooter .ac-gf-icon-replay::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-replaycircle::before,
 #ac-globalfooter .ac-gf-icon-replaycircle::after {
-    content: "􀚁";
+    content: "􀚁"
 }
 
 #ac-globalfooter .ac-gf-icon-replaysolid::before,
 #ac-globalfooter .ac-gf-icon-replaysolid::after {
-    content: "􀚂";
+    content: "􀚂"
 }
 
 #ac-globalfooter .ac-gf-icon-refresh::before,
 #ac-globalfooter .ac-gf-icon-refresh::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-refreshcircle::before,
 #ac-globalfooter .ac-gf-icon-refreshcircle::after {
-    content: "􀚃";
+    content: "􀚃"
 }
 
 #ac-globalfooter .ac-gf-icon-refreshsolid::before,
 #ac-globalfooter .ac-gf-icon-refreshsolid::after {
-    content: "􀚄";
+    content: "􀚄"
 }
 
 #ac-globalfooter .ac-gf-icon-circle::before,
 #ac-globalfooter .ac-gf-icon-circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-check::before,
 #ac-globalfooter .ac-gf-icon-check::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-checkcircle::before,
 #ac-globalfooter .ac-gf-icon-checkcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-checksolid::before,
 #ac-globalfooter .ac-gf-icon-checksolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-uturnbackward::before,
 #ac-globalfooter .ac-gf-icon-uturnbackward::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-uturnbackwardcircle::before,
 #ac-globalfooter .ac-gf-icon-uturnbackwardcircle::after {
-    content: "􀂎";
+    content: "􀂎"
 }
 
 #ac-globalfooter .ac-gf-icon-uturnbackwardsolid::before,
 #ac-globalfooter .ac-gf-icon-uturnbackwardsolid::after {
-    content: "􀂏";
+    content: "􀂏"
 }
 
 #ac-globalfooter .ac-gf-icon-uturnforward::before,
 #ac-globalfooter .ac-gf-icon-uturnforward::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-uturnforwardcircle::before,
 #ac-globalfooter .ac-gf-icon-uturnforwardcircle::after {
-    content: "􀂐";
+    content: "􀂐"
 }
 
 #ac-globalfooter .ac-gf-icon-uturnforwardsolid::before,
 #ac-globalfooter .ac-gf-icon-uturnforwardsolid::after {
-    content: "􀂑";
+    content: "􀂑"
 }
 
 #ac-globalfooter .ac-gf-icon-reset::before,
 #ac-globalfooter .ac-gf-icon-reset::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-resetcircle::before,
 #ac-globalfooter .ac-gf-icon-resetcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-resetsolid::before,
 #ac-globalfooter .ac-gf-icon-resetsolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-ellipsiscircle::before,
 #ac-globalfooter .ac-gf-icon-ellipsiscircle::after {
-    content: "􀍡";
+    content: "􀍡"
 }
 
 #ac-globalfooter .ac-gf-icon-ellipsissolid::before,
 #ac-globalfooter .ac-gf-icon-ellipsissolid::after {
-    content: "􀍢";
+    content: "􀍢"
 }
 
 #ac-globalfooter .ac-gf-icon-exclamation::before,
 #ac-globalfooter .ac-gf-icon-exclamation::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-exclamationcircle::before,
 #ac-globalfooter .ac-gf-icon-exclamationcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-exclamationsolid::before,
 #ac-globalfooter .ac-gf-icon-exclamationsolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-exclamationtriangle::before,
 #ac-globalfooter .ac-gf-icon-exclamationtriangle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-exclamationtrianglesolid::before,
 #ac-globalfooter .ac-gf-icon-exclamationtrianglesolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-infocircle::before,
 #ac-globalfooter .ac-gf-icon-infocircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-infosolid::before,
 #ac-globalfooter .ac-gf-icon-infosolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-question::before,
 #ac-globalfooter .ac-gf-icon-question::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-questioncircle::before,
 #ac-globalfooter .ac-gf-icon-questioncircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-questionsolid::before,
 #ac-globalfooter .ac-gf-icon-questionsolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-plus::before,
 #ac-globalfooter .ac-gf-icon-plus::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-pluscircle::before,
 #ac-globalfooter .ac-gf-icon-pluscircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-plussolid::before,
 #ac-globalfooter .ac-gf-icon-plussolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-minus::before,
 #ac-globalfooter .ac-gf-icon-minus::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-minuscircle::before,
 #ac-globalfooter .ac-gf-icon-minuscircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-minussolid::before,
 #ac-globalfooter .ac-gf-icon-minussolid::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-1circle::before,
 #ac-globalfooter .ac-gf-icon-1circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-2circle::before,
 #ac-globalfooter .ac-gf-icon-2circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-3circle::before,
 #ac-globalfooter .ac-gf-icon-3circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-4circle::before,
 #ac-globalfooter .ac-gf-icon-4circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-5circle::before,
 #ac-globalfooter .ac-gf-icon-5circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-6circle::before,
 #ac-globalfooter .ac-gf-icon-6circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-7circle::before,
 #ac-globalfooter .ac-gf-icon-7circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-8circle::before,
 #ac-globalfooter .ac-gf-icon-8circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-9circle::before,
 #ac-globalfooter .ac-gf-icon-9circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-10circle::before,
 #ac-globalfooter .ac-gf-icon-10circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-11circle::before,
 #ac-globalfooter .ac-gf-icon-11circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-12circle::before,
 #ac-globalfooter .ac-gf-icon-12circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-13circle::before,
 #ac-globalfooter .ac-gf-icon-13circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-14circle::before,
 #ac-globalfooter .ac-gf-icon-14circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-15circle::before,
 #ac-globalfooter .ac-gf-icon-15circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-16circle::before,
 #ac-globalfooter .ac-gf-icon-16circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-17circle::before,
 #ac-globalfooter .ac-gf-icon-17circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-18circle::before,
 #ac-globalfooter .ac-gf-icon-18circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-19circle::before,
 #ac-globalfooter .ac-gf-icon-19circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-20circle::before,
 #ac-globalfooter .ac-gf-icon-20circle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-close::before,
 #ac-globalfooter .ac-gf-icon-close::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-closecompact::before,
 #ac-globalfooter .ac-gf-icon-closecompact::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-paddleleft::before,
 #ac-globalfooter .ac-gf-icon-paddleleft::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-paddleleftcompact::before,
 #ac-globalfooter .ac-gf-icon-paddleleftcompact::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-paddleright::before,
 #ac-globalfooter .ac-gf-icon-paddleright::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-paddlerightcompact::before,
 #ac-globalfooter .ac-gf-icon-paddlerightcompact::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-paddleup::before,
 #ac-globalfooter .ac-gf-icon-paddleup::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-paddleupcompact::before,
 #ac-globalfooter .ac-gf-icon-paddleupcompact::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-paddledown::before,
 #ac-globalfooter .ac-gf-icon-paddledown::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-paddledowncompact::before,
 #ac-globalfooter .ac-gf-icon-paddledowncompact::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-thumbnailreplay::before,
 #ac-globalfooter .ac-gf-icon-thumbnailreplay::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-thumbnailpause::before,
 #ac-globalfooter .ac-gf-icon-thumbnailpause::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-thumbnailplay::before,
 #ac-globalfooter .ac-gf-icon-thumbnailplay::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-externalrtl::before,
 #ac-globalfooter .ac-gf-icon-externalrtl::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-questionrtl::before,
 #ac-globalfooter .ac-gf-icon-questionrtl::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-questioncirclertl::before,
 #ac-globalfooter .ac-gf-icon-questioncirclertl::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-questionsolidrtl::before,
 #ac-globalfooter .ac-gf-icon-questionsolidrtl::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-icon-downloadcircle::before,
 #ac-globalfooter .ac-gf-icon-downloadcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter a.ac-gf-icon {
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter a.ac-gf-icon:hover {
-    text-decoration: underline;
+    text-decoration: underline
 }
 
 #ac-globalfooter:not([dir=rtl]) .ac-gf-more::before,
 #ac-globalfooter:not([dir=rtl]) .ac-gf-more::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-more-block {
-    margin-top: .5em;
+    margin-top: .5em
 }
 
 #ac-globalfooter a.ac-gf-more {
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter a.ac-gf-more:hover {
-    text-decoration: underline;
+    text-decoration: underline
 }
 
 #ac-globalfooter:not([dir=rtl]) .ac-gf-icon-chevronstart::before,
 #ac-globalfooter:not([dir=rtl]) .ac-gf-icon-chevronstart::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter:not([dir=rtl]) .ac-gf-icon-chevronstartcircle::before,
 #ac-globalfooter:not([dir=rtl]) .ac-gf-icon-chevronstartcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter:not([dir=rtl]) .ac-gf-icon-chevronend::before,
 #ac-globalfooter:not([dir=rtl]) .ac-gf-icon-chevronend::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter:not([dir=rtl]) .ac-gf-icon-chevronendcircle::before,
 #ac-globalfooter:not([dir=rtl]) .ac-gf-icon-chevronendcircle::after {
-    content: "";
+    content: ""
 }
 
 #ac-globalfooter .ac-gf-buystrip {
@@ -903,7 +903,7 @@ h3 #ac-globalfooter sup {
     --buystrip-content-padding: 22px;
     --buystrip-items-padding-top: 0;
     --buystrip-items-padding-bottom: 56px;
-    color: var(--buystrip-text-color);
+    color: var(--buystrip-text-color)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip,
@@ -913,7 +913,7 @@ h3 #ac-globalfooter sup {
     --buystrip-text-color: rgba(255, 255, 255, 0.92);
     --buystrip-text-secondary-color: rgba(255, 255, 255, 0.56);
     --buystrip-link-color: rgb(41, 151, 255);
-    --buystrip-icon-color: rgba(255, 255, 255, 0.56);
+    --buystrip-icon-color: rgba(255, 255, 255, 0.56)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip {
@@ -922,23 +922,23 @@ h3 #ac-globalfooter sup {
     --buystrip-text-color: rgba(0, 0, 0, 0.88);
     --buystrip-text-secondary-color: rgba(0, 0, 0, 0.56);
     --buystrip-link-color: rgb(0, 102, 204);
-    --buystrip-icon-color: rgba(0, 0, 0, 0.56);
+    --buystrip-icon-color: rgba(0, 0, 0, 0.56)
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-buystrip {
-        --buystrip-content-padding: 16px;
+        --buystrip-content-padding: 16px
     }
 }
 
 @media(max-width: 480px) {
     #ac-globalfooter .ac-gf-buystrip {
-        --buystrip-items-padding-top: 8px;
+        --buystrip-items-padding-top: 8px
     }
 }
 
 #ac-globalfooter .ac-gf-buystrip-background {
-    background: var(--buystrip-background);
+    background: var(--buystrip-background)
 }
 
 #ac-globalfooter .ac-gf-buystrip-visuallyhidden {
@@ -950,18 +950,18 @@ h3 #ac-globalfooter sup {
     height: 1px;
     width: 1px;
     padding: 0;
-    border: 0;
+    border: 0
 }
 
 #ac-globalfooter .ac-gf-buystrip-content {
     margin: 0 auto;
     max-width: var(--buystrip-content-maxwidth);
-    padding: 0 var(--buystrip-content-padding);
+    padding: 0 var(--buystrip-content-padding)
 }
 
 #ac-globalfooter:not([dir=rtl]) .ac-gf-buystrip-content {
     padding-inline-start: max(var(--buystrip-content-padding), env(safe-area-inset-left));
-    padding-inline-end: max(var(--buystrip-content-padding), env(safe-area-inset-right));
+    padding-inline-end: max(var(--buystrip-content-padding), env(safe-area-inset-right))
 }
 
 #ac-globalfooter .ac-gf-buystrip-info {
@@ -975,12 +975,12 @@ h3 #ac-globalfooter sup {
     justify-content: center;
     padding-top: var(--buystrip-items-padding-top);
     padding-bottom: var(--buystrip-items-padding-bottom);
-    text-align: center;
+    text-align: center
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-keyline,
 #ac-globalfooter .ac-gf-buystrip-info {
-    border-bottom: 1px solid var(--buystrip-border-color);
+    border-bottom: 1px solid var(--buystrip-border-color)
 }
 
 #ac-globalfooter.ac-gf-buystrip-elevated .ac-gf-buystrip-info {
@@ -988,42 +988,42 @@ h3 #ac-globalfooter sup {
     line-height: 1.4211026316;
     font-weight: 400;
     letter-spacing: .012em;
-    font-family: "SF Pro Display", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    font-family: "SF Pro Display", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column {
     flex: 1 25%;
-    max-width: 410px;
+    max-width: 410px
 }
 
 @media(max-width: 1023px) {
     #ac-globalfooter .ac-gf-buystrip-info-column {
-        flex-basis: 50%;
+        flex-basis: 50%
     }
 }
 
 @media(max-width: 480px) {
     #ac-globalfooter .ac-gf-buystrip-info-column {
-        flex-basis: 100%;
+        flex-basis: 100%
     }
 }
 
 @media(max-width: 1023px) {
     #ac-globalfooter .ac-gf-buystrip-info-column:last-child:nth-child(3) {
-        flex-basis: 100%;
+        flex-basis: 100%
     }
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column:first-child:nth-last-child(2),
 #ac-globalfooter .ac-gf-buystrip-info-column:last-child:nth-child(2) {
-    flex-basis: 50%;
+    flex-basis: 50%
 }
 
 @media(max-width: 480px) {
 
     #ac-globalfooter .ac-gf-buystrip-info-column:first-child:nth-last-child(2),
     #ac-globalfooter .ac-gf-buystrip-info-column:last-child:nth-child(2) {
-        flex-basis: 100%;
+        flex-basis: 100%
     }
 }
 
@@ -1033,12 +1033,12 @@ h3 #ac-globalfooter sup {
     position: relative;
     text-align: center;
     width: 216px;
-    z-index: 1;
+    z-index: 1
 }
 
 @media(max-width: 734px) {
     #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-content {
-        padding-top: 36px;
+        padding-top: 36px
     }
 }
 
@@ -1046,236 +1046,236 @@ h3 #ac-globalfooter sup {
     margin: 0 auto;
     height: 56px;
     color: var(--buystrip-icon-color);
-    opacity: .56;
+    opacity: .56
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon svg {
     width: auto;
-    height: 100%;
+    height: 100%
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-appletvplus {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/appletvplus/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/appletvplus/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-appletvplus,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-appletvplus {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/appletvplus/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/appletvplus/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-appletvplus {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/appletvplus/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/appletvplus/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-asa {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/asa/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/asa/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-asa,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-asa {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/asa/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/asa/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-asa {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/asa/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/asa/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-bag {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/bag/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/bag/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-bag,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-bag {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/bag/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/bag/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-bag {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/bag/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/bag/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-call {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/call/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/call/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-call,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-call {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/call/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/call/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-call {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/call/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/call/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-engraving {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/engraving/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/engraving/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-engraving,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-engraving {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/engraving/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/engraving/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-engraving {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/engraving/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/engraving/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-financing {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/financing/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/financing/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-financing,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-financing {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/financing/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/financing/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-financing {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/financing/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/financing/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-giftwrap {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/giftwrap/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/giftwrap/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-giftwrap,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-giftwrap {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/giftwrap/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/giftwrap/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-giftwrap {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/giftwrap/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/giftwrap/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-help {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/help/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/help/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-help,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-help {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/help/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/help/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-help {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/help/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/help/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-homekit {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/homekit/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/homekit/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-homekit,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-homekit {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/homekit/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/homekit/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-homekit {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/homekit/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/homekit/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-learning {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/learning/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/learning/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-learning,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-learning {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/learning/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/learning/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-learning {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/learning/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/learning/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-personal_setup {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/personal_setup/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/personal_setup/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-personal_setup,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-personal_setup {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/personal_setup/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/personal_setup/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-personal_setup {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/personal_setup/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/personal_setup/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-retail {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/retail/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/retail/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-retail,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-retail {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/retail/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/retail/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-retail {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/retail/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/retail/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-shipping {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/shipping/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/shipping/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-shipping,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-shipping {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/shipping/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/shipping/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-shipping {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/shipping/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/shipping/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-thirdparty_retail {
     background-image: var(--buystrip-item-background-image);
     background-size: 100% 56px;
     background-size: 100% 56px;
-    --buystrip-item-background-image: url(../assets/ac-buystrip/thirdparty_retail/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/thirdparty_retail/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-thirdparty_retail,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-thirdparty_retail {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/thirdparty_retail/icon_dark_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/thirdparty_retail/icon_dark_large.svg)
 }
 
 #ac-globalfooter.ac-gf-buystrip-light .ac-gf-buystrip-info-column .ac-gf-buystrip-info-icon-thirdparty_retail {
-    --buystrip-item-background-image: url(../assets/ac-buystrip/thirdparty_retail/icon_large.svg);
+    --buystrip-item-background-image: url(../assets/ac-buystrip/thirdparty_retail/icon_large.svg)
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-title,
@@ -1283,7 +1283,7 @@ h3 #ac-globalfooter sup {
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-caption,
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-caption-secondary,
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-cta {
-    margin: 0;
+    margin: 0
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-title {
@@ -1293,69 +1293,69 @@ h3 #ac-globalfooter sup {
     letter-spacing: .012em;
     font-family: "SF Pro Display", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
     color: var(--buystrip-text-color);
-    margin-top: .525em;
+    margin-top: .525em
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-copy {
     color: var(--buystrip-text-color);
     display: block;
-    margin-top: .4em;
+    margin-top: .4em
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-copy+.ac-gf-buystrip-info-column-copy {
-    margin-top: .8em;
+    margin-top: .8em
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-caption {
     display: block;
-    margin-top: .8em;
+    margin-top: .8em
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-caption-secondary {
     color: var(--buystrip-text-secondary-color);
-    display: block;
+    display: block
 }
 
 #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-cta {
     color: var(--buystrip-link-color);
     margin-top: .8em;
-    display: inline-block;
+    display: inline-block
 }
 
 #ac-globalfooter.no-js .ac-gf-buystrip-info-column .ac-gf-buystrip-info-cta-chat {
-    display: none;
+    display: none
 }
 
 @media(max-width: 480px) {
     #ac-globalfooter .ac-gf-buystrip-info-column .ac-gf-buystrip-info-column:first-child .ac-gf-buystrip-info-column-content {
-        padding-top: 36px;
+        padding-top: 36px
     }
 }
 
 #ac-globalfooter.ac-gf-buystrip-elevated .ac-gf-buystrip-info-column:first-child:nth-last-child(4),
 #ac-globalfooter.ac-gf-buystrip-elevated .ac-gf-buystrip-info-column:first-child:nth-last-child(4)~.ac-gf-buystrip-info-column {
-    flex-basis: 50%;
+    flex-basis: 50%
 }
 
 @media(max-width: 480px) {
 
     #ac-globalfooter.ac-gf-buystrip-elevated .ac-gf-buystrip-info-column:first-child:nth-last-child(4),
     #ac-globalfooter.ac-gf-buystrip-elevated .ac-gf-buystrip-info-column:first-child:nth-last-child(4)~.ac-gf-buystrip-info-column {
-        flex-basis: 100%;
+        flex-basis: 100%
     }
 }
 
 #ac-globalfooter.ac-gf-buystrip-elevated .ac-gf-buystrip-info-column .ac-gf-buystrip-info-content {
     width: 294px;
     padding-left: 8px;
-    padding-right: 8px;
+    padding-right: 8px
 }
 
 @media(max-width: 480px) {
     #ac-globalfooter.ac-gf-buystrip-elevated .ac-gf-buystrip-info-column .ac-gf-buystrip-info-content {
         width: 240px;
         padding-left: 0;
-        padding-right: 0;
+        padding-right: 0
     }
 }
 
@@ -1365,7 +1365,7 @@ h3 #ac-globalfooter sup {
     font-weight: 600;
     letter-spacing: .011em;
     font-family: "SF Pro Display", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
-    margin-top: .53em;
+    margin-top: .53em
 }
 
 #ac-globalfooter {
@@ -1389,7 +1389,7 @@ h3 #ac-globalfooter sup {
     min-width: 1024px;
     overflow: hidden;
     position: relative;
-    z-index: 1;
+    z-index: 1
 }
 
 .ac-globalfooter-dark #ac-globalfooter,
@@ -1400,7 +1400,7 @@ h3 #ac-globalfooter sup {
     --footer-link-color: rgba(255, 255, 255, 0.8);
     --footer-pipe-color: rgba(255, 255, 255, 0.4);
     --footer-directory-title-color: rgba(255, 255, 255, 0.92);
-    --footer-directory-title-color-hover: #fff;
+    --footer-directory-title-color-hover: #fff
 }
 
 #ac-globalfooter.theme-light,
@@ -1411,12 +1411,12 @@ h3 #ac-globalfooter sup {
     --footer-link-color: rgba(0, 0, 0, 0.72);
     --footer-pipe-color: rgba(0, 0, 0, 0.48);
     --footer-directory-title-color: rgba(0, 0, 0, 0.88);
-    --footer-directory-title-color-hover: #000;
+    --footer-directory-title-color-hover: #000
 }
 
 @media(max-width: 1044px) {
     #ac-globalfooter {
-        min-width: 320px;
+        min-width: 320px
     }
 }
 
@@ -1426,7 +1426,7 @@ h3 #ac-globalfooter sup {
 #ac-globalfooter h4,
 #ac-globalfooter h5,
 #ac-globalfooter h6 {
-    color: var(--footer-directory-title-color);
+    color: var(--footer-directory-title-color)
 }
 
 #ac-globalfooter h1>button,
@@ -1435,62 +1435,62 @@ h3 #ac-globalfooter sup {
 #ac-globalfooter h4>button,
 #ac-globalfooter h5>button,
 #ac-globalfooter h6>button {
-    color: var(--footer-directory-title-color);
+    color: var(--footer-directory-title-color)
 }
 
 #ac-globalfooter a {
     color: var(--footer-link-color);
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter a:hover {
-    text-decoration: underline;
+    text-decoration: underline
 }
 
 #ac-globalfooter a.ac-gf-block {
     color: inherit;
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter a.ac-gf-block:hover {
-    color: inherit;
+    color: inherit
 }
 
 .ac-globalfooter-dark #ac-globalfooter a.ac-gf-block,
 #ac-globalfooter.ac-globalfooter-dark a.ac-gf-block {
-    color: inherit;
+    color: inherit
 }
 
 .ac-globalfooter-dark #ac-globalfooter a.ac-gf-block .ac-gf-block-link,
 #ac-globalfooter.ac-globalfooter-dark a.ac-gf-block .ac-gf-block-link {
-    color: #2997ff;
+    color: #2997ff
 }
 
 #ac-globalfooter .ac-gf-content {
     margin: 0 auto;
     max-width: 980px;
-    padding: 0 22px;
+    padding: 0 22px
 }
 
 #ac-globalfooter:not([dir=rtl]) .ac-gf-content {
     padding-inline-start: max(22px, env(safe-area-inset-left));
-    padding-inline-end: max(22px, env(safe-area-inset-right));
+    padding-inline-end: max(22px, env(safe-area-inset-right))
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter:not([dir=rtl]) .ac-gf-content {
         padding-inline-start: max(16px, env(safe-area-inset-left));
-        padding-inline-end: max(16px, env(safe-area-inset-right));
+        padding-inline-end: max(16px, env(safe-area-inset-right))
     }
 }
 
 @media(prefers-contrast: more) {
     #ac-globalfooter .ac-gf-content a:link {
-        text-decoration: underline;
+        text-decoration: underline
     }
 
     #ac-globalfooter .ac-gf-content a:link:hover {
-        text-decoration: underline;
+        text-decoration: underline
     }
 }
 
@@ -1503,35 +1503,35 @@ h3 #ac-globalfooter sup {
     height: 1px;
     width: 1px;
     padding: 0;
-    border: 0;
+    border: 0
 }
 
 #ac-globalfooter .ac-gf-sosumi {
     border-bottom: 1px solid var(--footer-section-border-color);
-    padding: 17px 0 11px;
+    padding: 17px 0 11px
 }
 
 #ac-globalfooter .ac-gf-sosumi a {
-    text-decoration: underline;
+    text-decoration: underline
 }
 
 #ac-globalfooter .ac-gf-sosumi ol {
     list-style-position: outside;
     margin: 0;
-    padding: 0 17px;
+    padding: 0 17px
 }
 
 #ac-globalfooter .ac-gf-sosumi ol li {
-    list-style-type: decimal;
+    list-style-type: decimal
 }
 
 #ac-globalfooter .ac-gf-sosumi ul {
     list-style: none;
-    margin: 0;
+    margin: 0
 }
 
 #ac-globalfooter .ac-gf-sosumi li {
-    padding-bottom: .8em;
+    padding-bottom: .8em
 }
 
 #ac-globalfooter .ac-gf-sosumi p,
@@ -1540,33 +1540,33 @@ h3 #ac-globalfooter sup {
     line-height: 1.3333733333;
     font-weight: 400;
     letter-spacing: -0.01em;
-    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif
 }
 
 #ac-globalfooter .ac-gf-sosumi small {
-    font-size: 1em;
+    font-size: 1em
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs {
     padding: 17px 0;
     position: relative;
     z-index: 1;
-    color: var(--footer-link-color);
+    color: var(--footer-link-color)
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs::before,
 #ac-globalfooter .ac-gf-breadcrumbs::after {
     content: " ";
-    display: table;
+    display: table
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs::after {
-    clear: both;
+    clear: both
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-breadcrumbs {
-        border-bottom: 1px solid var(--footer-section-border-color);
+        border-bottom: 1px solid var(--footer-section-border-color)
     }
 }
 
@@ -1574,7 +1574,7 @@ h3 #ac-globalfooter sup {
     position: absolute;
     inset-inline-start: 0;
     z-index: 2;
-    top: 17px;
+    top: 17px
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-home-icon {
@@ -1586,35 +1586,35 @@ h3 #ac-globalfooter sup {
     color: rgba(0, 0, 0, 0);
     background-color: rgba(0, 0, 0, .72);
     -webkit-mask-image: url(../assets/ac-footer/breadcrumbs/apple/icon_large.svg);
-    mask-image: url(../assets/ac-footer/breadcrumbs/apple/icon_large.svg);
+    mask-image: url(../assets/ac-footer/breadcrumbs/apple/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-breadcrumbs-home-icon,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-breadcrumbs-home-icon {
-    background-color: rgba(255, 255, 255, .8);
+    background-color: rgba(255, 255, 255, .8)
 }
 
 #ac-globalfooter.theme-light .ac-gf-breadcrumbs-home-icon,
 #ac-globalfooter.ac-gf-light .ac-gf-breadcrumbs-home-icon {
-    background-color: rgba(0, 0, 0, .72);
+    background-color: rgba(0, 0, 0, .72)
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-home:hover {
-    text-decoration: none;
+    text-decoration: none
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-home:hover .ac-gf-breadcrumbs-home-icon {
-    background-color: rgba(0, 0, 0, .88);
+    background-color: rgba(0, 0, 0, .88)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-breadcrumbs-home:hover .ac-gf-breadcrumbs-home-icon,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-breadcrumbs-home:hover .ac-gf-breadcrumbs-home-icon {
-    background-color: rgba(255, 255, 255, .92);
+    background-color: rgba(255, 255, 255, .92)
 }
 
 #ac-globalfooter.theme-light .ac-gf-breadcrumbs-home:hover .ac-gf-breadcrumbs-home-icon,
 #ac-globalfooter.ac-gf-light .ac-gf-breadcrumbs-home:hover .ac-gf-breadcrumbs-home-icon {
-    background-color: rgba(0, 0, 0, .88);
+    background-color: rgba(0, 0, 0, .88)
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-home-label {
@@ -1626,7 +1626,7 @@ h3 #ac-globalfooter sup {
     height: 1px;
     width: 1px;
     padding: 0;
-    border: 0;
+    border: 0
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-path {
@@ -1636,24 +1636,24 @@ h3 #ac-globalfooter sup {
     letter-spacing: -0.01em;
     font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
     position: relative;
-    z-index: 1;
+    z-index: 1
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-path::before,
 #ac-globalfooter .ac-gf-breadcrumbs-path::after {
     content: " ";
-    display: table;
+    display: table
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-path::after {
-    clear: both;
+    clear: both
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-list {
     max-height: 9999px;
     padding-inline-start: 25px;
     text-align: start;
-    list-style: none;
+    list-style: none
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-item {
@@ -1662,11 +1662,11 @@ h3 #ac-globalfooter sup {
     max-width: 100%;
     overflow: hidden;
     text-overflow: ellipsis;
-    white-space: nowrap;
+    white-space: nowrap
 }
 
 #ac-globalfooter:not([dir=rtl]) .ac-gf-breadcrumbs-item {
-    float: left;
+    float: left
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-item:before {
@@ -1681,17 +1681,17 @@ h3 #ac-globalfooter sup {
     margin-inline-end: 11px;
     background-color: rgba(0, 0, 0, .48);
     -webkit-mask-image: url(../assets/ac-footer/breadcrumbs/separator/icon_large.svg);
-    mask-image: url(../assets/ac-footer/breadcrumbs/separator/icon_large.svg);
+    mask-image: url(../assets/ac-footer/breadcrumbs/separator/icon_large.svg)
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-breadcrumbs-item:before,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-breadcrumbs-item:before {
-    background-color: rgba(255, 255, 255, .4);
+    background-color: rgba(255, 255, 255, .4)
 }
 
 #ac-globalfooter.theme-light .ac-gf-breadcrumbs-item:before,
 #ac-globalfooter.ac-gf-light .ac-gf-breadcrumbs-item:before {
-    background-color: rgba(0, 0, 0, .48);
+    background-color: rgba(0, 0, 0, .48)
 }
 
 #ac-globalfooter .ac-gf-directory {
@@ -1702,31 +1702,31 @@ h3 #ac-globalfooter sup {
     font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
     display: flex;
     flex-wrap: nowrap;
-    padding-top: 20px;
+    padding-top: 20px
 }
 
 #ac-globalfooter .ac-gf-directory:last-child {
-    padding-bottom: 28px;
+    padding-bottom: 28px
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-directory {
-        flex-direction: column;
+        flex-direction: column
     }
 }
 
 #ac-globalfooter .ac-gf-directory-column {
-    flex-basis: 25%;
+    flex-basis: 25%
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-directory-column {
-        flex-basis: auto;
+        flex-basis: auto
     }
 }
 
 #ac-globalfooter .ac-gf-directory-column-section {
-    pointer-events: none;
+    pointer-events: none
 }
 
 @media(max-width: 833px) {
@@ -1738,7 +1738,7 @@ h3 #ac-globalfooter sup {
         margin-inline-start: calc(var(--footer-directory-title-focus-offset)*-1);
         width: calc(100% + var(--footer-directory-title-focus-offset)*2);
         padding: 0 var(--footer-directory-title-focus-offset) 1px;
-        box-sizing: border-box;
+        box-sizing: border-box
     }
 
     #ac-globalfooter .ac-gf-directory-column-section::after {
@@ -1749,17 +1749,17 @@ h3 #ac-globalfooter sup {
         bottom: 0;
         height: 1px;
         background-color: var(--footer-section-border-color);
-        z-index: 3;
+        z-index: 3
     }
 }
 
 #ac-globalfooter .ac-gf-directory-column-section~.ac-gf-directory-column-section {
-    padding-top: 24px;
+    padding-top: 24px
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-directory-column-section~.ac-gf-directory-column-section {
-        padding-top: 0;
+        padding-top: 0
     }
 }
 
@@ -1773,13 +1773,13 @@ h3 #ac-globalfooter sup {
     font-weight: 600;
     margin-bottom: .8em;
     margin-inline-end: 20px;
-    outline: none;
+    outline: none
 }
 
 #ac-globalfooter .ac-gf-directory-column-section-title-button {
     border: none;
     display: none;
-    text-align: start;
+    text-align: start
 }
 
 @media(max-width: 833px) {
@@ -1796,11 +1796,11 @@ h3 #ac-globalfooter sup {
         position: relative;
         -webkit-user-select: none;
         user-select: none;
-        z-index: 2;
+        z-index: 2
     }
 
     #ac-globalfooter .ac-gf-directory-column-section-title-button:hover {
-        color: var(--footer-directory-title-color-hover);
+        color: var(--footer-directory-title-color-hover)
     }
 
     #ac-globalfooter .ac-gf-directory-column-section-title-button::after {
@@ -1810,18 +1810,18 @@ h3 #ac-globalfooter sup {
         top: 0;
         right: -4px;
         bottom: 0;
-        left: -4px;
+        left: -4px
     }
 
     #ac-globalfooter .ac-gf-directory-column-section-title-button:focus-visible::after {
         --sk-focus-offset: calc(var(--footer-directory-title-focus-offset) - 6px);
-        outline: 2px solid var(--sk-focus-color, #165EB4);
-        outline-offset: var(--sk-focus-offset, 1px);
+        outline: 2px solid var(--sk-focus-color, #0071e3);
+        outline-offset: var(--sk-focus-offset, 1px)
     }
 }
 
 #ac-globalfooter .ac-gf-directory-column-section-title-icon {
-    display: none;
+    display: none
 }
 
 @media(max-width: 833px) {
@@ -1834,28 +1834,28 @@ h3 #ac-globalfooter sup {
         font-size: 14px;
         font-weight: normal;
         color: var(--footer-directory-title-color);
-        transition: transform .3s ease;
+        transition: transform .3s ease
     }
 
     #ac-globalfooter:not([dir=rtl]) .ac-gf-directory-column-section-title-icon {
-        float: right;
+        float: right
     }
 }
 
 #ac-globalfooter .ac-gf-directory-column-section-title>.ac-gf-directory-column-section-title-text {
-    display: block;
+    display: block
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-directory-column-section-title>.ac-gf-directory-column-section-title-text {
-        display: none;
+        display: none
     }
 }
 
 #ac-globalfooter .ac-gf-directory-column-section-list {
     margin-inline-end: 20px;
     list-style: none;
-    padding: 0;
+    padding: 0
 }
 
 @media(max-width: 833px) {
@@ -1871,46 +1871,46 @@ h3 #ac-globalfooter sup {
         visibility: hidden;
         z-index: -1;
         transform: translateY(-100px);
-        will-change: transform;
+        will-change: transform
     }
 
     #ac-globalfooter.no-js .ac-gf-directory-column-section-list {
         position: static;
         visibility: visible;
-        transform: none;
+        transform: none
     }
 }
 
 #ac-globalfooter .ac-gf-directory-column-section-item {
     display: block;
     pointer-events: auto;
-    margin-bottom: .8em;
+    margin-bottom: .8em
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-directory-column-section-item {
-        margin-bottom: 0;
+        margin-bottom: 0
     }
 }
 
 #ac-globalfooter .ac-gf-directory-column-section-item:last-child {
-    margin-bottom: 0;
+    margin-bottom: 0
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-directory-column-section-link {
         padding: 6px 14px;
-        display: block;
+        display: block
     }
 
     #ac-globalfooter .ac-gf-directory-column-section-link:focus-visible {
-        outline-offset: -6px;
+        outline-offset: -6px
     }
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-directory-column-section.ac-gf-directory-column-expanded .ac-gf-directory-column-section-title {
-        color: var(--footer-directory-title-color-hover);
+        color: var(--footer-directory-title-color-hover)
     }
 
     #ac-globalfooter .ac-gf-directory-column-section.ac-gf-directory-column-expanded .ac-gf-directory-column-section-list {
@@ -1918,45 +1918,45 @@ h3 #ac-globalfooter sup {
         visibility: visible;
         z-index: 1;
         transform: none;
-        transition: transform 300ms ease;
+        transition: transform 300ms ease
     }
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs+.ac-gf-directory {
-    padding-top: 0;
+    padding-top: 0
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-breadcrumbs+.ac-gf-directory {
-        padding-top: 0;
+        padding-top: 0
     }
 }
 
 #ac-globalfooter .ac-gf-footer {
     border-top: 1px solid var(--footer-section-border-color);
     padding: 17px 0 11px;
-    padding-bottom: calc(11px + env(safe-area-inset-bottom));
+    padding-bottom: calc(11px + env(safe-area-inset-bottom))
 }
 
 @supports(padding: calc(max(0px))) {
     #ac-globalfooter .ac-gf-footer {
-        padding-bottom: max(11px, env(safe-area-inset-bottom));
+        padding-bottom: max(11px, env(safe-area-inset-bottom))
     }
 }
 
 #ac-globalfooter .ac-gf-footer:nth-child(2) {
-    border-top: none;
+    border-top: none
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-footer {
         padding-bottom: 9px;
-        padding-bottom: calc(9px + env(safe-area-inset-bottom));
+        padding-bottom: calc(9px + env(safe-area-inset-bottom))
     }
 
     @supports(padding: calc(max(0px))) {
         #ac-globalfooter .ac-gf-footer {
-            padding-bottom: max(9px, env(safe-area-inset-bottom));
+            padding-bottom: max(9px, env(safe-area-inset-bottom))
         }
     }
 }
@@ -1964,39 +1964,39 @@ h3 #ac-globalfooter sup {
 #ac-globalfooter .ac-gf-footer-shop {
     --footer-mini-shop-link-color: rgb(0, 102, 204);
     max-height: 9999px;
-    padding-bottom: 3px;
+    padding-bottom: 3px
 }
 
 .ac-globalfooter-dark #ac-globalfooter .ac-gf-footer-shop,
 #ac-globalfooter.ac-globalfooter-dark .ac-gf-footer-shop {
-    --footer-mini-shop-link-color: rgb(41, 151, 255);
+    --footer-mini-shop-link-color: rgb(41, 151, 255)
 }
 
 #ac-globalfooter.theme-light .ac-gf-footer-shop,
 #ac-globalfooter.ac-gf-light .ac-gf-footer-shop {
-    --footer-mini-shop-link-color: rgb(0, 102, 204);
+    --footer-mini-shop-link-color: rgb(0, 102, 204)
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-footer-shop {
-        padding-bottom: 10px;
+        padding-bottom: 10px
     }
 }
 
 #ac-globalfooter .ac-gf-footer-shop a,
 #ac-globalfooter .ac-gf-footer-shop a:hover {
     color: var(--footer-mini-shop-link-color);
-    text-decoration: underline;
+    text-decoration: underline
 }
 
 #ac-globalfooter .ac-gf-footer-end {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-between
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-footer-end {
-        display: block;
+        display: block
     }
 }
 
@@ -2006,41 +2006,41 @@ h3 #ac-globalfooter sup {
     top: -3px;
     z-index: 2;
     white-space: nowrap;
-    float: inline-end;
+    float: inline-end
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-footer-locale {
         float: none;
-        padding-top: 4px;
+        padding-top: 4px
     }
 }
 
 #ac-globalfooter .ac-gf-footer-locale-large {
-    float: unset;
+    float: unset
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-footer-locale-large {
-        display: none;
+        display: none
     }
 }
 
 #ac-globalfooter .ac-gf-footer-locale-small {
     float: unset;
-    display: none;
+    display: none
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-footer-locale-small {
-        display: block;
+        display: block
     }
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link {
     position: relative;
     margin-inline-start: 14px;
-    display: inline-block;
+    display: inline-block
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link:before {
@@ -2052,7 +2052,7 @@ h3 #ac-globalfooter sup {
     margin-top: 3px;
     margin-bottom: 3px;
     margin-inline-start: -9px;
-    margin-inline-end: 0px;
+    margin-inline-end: 0px
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link:after {
@@ -2061,50 +2061,50 @@ h3 #ac-globalfooter sup {
     top: 0;
     inset-inline-end: 0;
     bottom: 0;
-    inset-inline-start: 0;
+    inset-inline-start: 0
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link:first-child {
     margin-inline-start: 0;
-    padding-inline-start: 0;
+    padding-inline-start: 0
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link:first-child:before {
-    display: none;
+    display: none
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link:first-child:after {
-    inset-inline-start: 0;
+    inset-inline-start: 0
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link:focus-visible {
-    outline: none;
+    outline: none
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link:focus-visible:after {
-    outline: 2px solid var(--sk-focus-color, #165EB4);
-    outline-offset: var(--sk-focus-offset, 1px);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
+    outline-offset: var(--sk-focus-offset, 1px)
 }
 
 #ac-globalfooter .ac-gf-footer-legal {
     position: relative;
     top: -3px;
-    z-index: 1;
+    z-index: 1
 }
 
 #ac-globalfooter .ac-gf-footer-legal::before,
 #ac-globalfooter .ac-gf-footer-legal::after {
     content: " ";
-    display: table;
+    display: table
 }
 
 #ac-globalfooter .ac-gf-footer-legal::after {
-    clear: both;
+    clear: both
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-footer-legal {
-        padding-top: 12px;
+        padding-top: 12px
     }
 }
 
@@ -2113,14 +2113,14 @@ h3 #ac-globalfooter sup {
     margin-inline-end: 30px;
     margin-top: 5px;
     list-style-type: none;
-    float: inline-start;
+    float: inline-start
 }
 
 @media(max-width: 1023px) {
 
     #ac-globalfooter .ac-gf-footer-legal-copyright,
     #ac-globalfooter .ac-gf-footer-legal-links {
-        float: none;
+        float: none
     }
 }
 
@@ -2128,26 +2128,26 @@ h3 #ac-globalfooter sup {
 
     #ac-globalfooter .ac-gf-footer-legal-copyright,
     #ac-globalfooter .ac-gf-footer-legal-links {
-        margin-inline-end: 0;
+        margin-inline-end: 0
     }
 }
 
 #ac-globalfooter .ac-gf-footer-legal-copyright {
-    max-height: 9999px;
+    max-height: 9999px
 }
 
 #ac-globalfooter .ac-gf-footer-legal-links {
     position: relative;
     top: -5px;
     margin-inline-start: 0;
-    z-index: 1;
+    z-index: 1
 }
 
 #ac-globalfooter .ac-gf-footer-legal-links-item {
     position: relative;
     margin-inline-end: 6px;
     display: inline-block;
-    margin-top: 5px;
+    margin-top: 5px
 }
 
 #ac-globalfooter .ac-gf-footer-legal-links-item:before {
@@ -2157,7 +2157,7 @@ h3 #ac-globalfooter sup {
     inset-inline-end: 9px;
     bottom: 0;
     inset-inline-start: 0;
-    pointer-events: none;
+    pointer-events: none
 }
 
 #ac-globalfooter .ac-gf-footer-legal-links-item:after {
@@ -2166,27 +2166,27 @@ h3 #ac-globalfooter sup {
     height: 10px;
     width: 1px;
     background-color: var(--footer-pipe-color);
-    margin: 3px 0;
+    margin: 3px 0
 }
 
 #ac-globalfooter .ac-gf-footer-legal-links-item:last-child:after {
-    display: none;
+    display: none
 }
 
 #ac-globalfooter .ac-gf-footer-legal-links-item:focus-within:before {
-    outline: 2px solid var(--sk-focus-color, #165EB4);
-    outline-offset: var(--sk-focus-offset, 1px);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
+    outline-offset: var(--sk-focus-offset, 1px)
 }
 
 @media(max-width: 1023px) {
     #ac-globalfooter .ac-gf-footer-legal-links-item {
-        margin-top: 4px;
+        margin-top: 4px
     }
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-footer-legal-links-item {
-        margin-top: 5px;
+        margin-top: 5px
     }
 }
 
@@ -2194,49 +2194,49 @@ h3 #ac-globalfooter sup {
     padding: 0 9px;
     margin-inline-start: -9px;
     display: inline-block;
-    white-space: nowrap;
+    white-space: nowrap
 }
 
 #ac-globalfooter .ac-gf-footer-legal-link:focus-visible {
-    outline: none;
+    outline: none
 }
 
 #ac-globalfooter .ac-gf-buystrip+.ac-gf-footer {
-    border-top: none;
+    border-top: none
 }
 
 #ac-globalfooter .ac-gf-footer.ac-gf-footer-no-border,
 #ac-globalfooter .ac-gf-sosumi+.ac-gf-footer {
-    border-top: none;
+    border-top: none
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-breadcrumbs+.ac-gf-footer {
-        border-top: none;
+        border-top: none
     }
 }
 
 #ac-globalfooter .ac-gf-directory+.ac-gf-footer {
     padding-top: 37px;
-    border-top: none;
+    border-top: none
 }
 
 @media(max-width: 833px) {
     #ac-globalfooter .ac-gf-directory+.ac-gf-footer {
-        padding-top: 17px;
+        padding-top: 17px
     }
 }
 
 #ac-globalfooter .ac-gf-directory+.ac-gf-footer .ac-gf-footer-shop {
     margin-bottom: 16px;
     padding-bottom: 19px;
-    border-bottom: 1px solid var(--footer-section-border-color);
+    border-bottom: 1px solid var(--footer-section-border-color)
 }
 
 @media(min-width: 834px)and (max-width: 1023px) {
     #ac-globalfooter .ac-gf-directory+.ac-gf-footer .ac-gf-footer-shop {
         margin-bottom: 17px;
-        padding-bottom: 18px;
+        padding-bottom: 18px
     }
 }
 
@@ -2244,36 +2244,36 @@ h3 #ac-globalfooter sup {
     #ac-globalfooter .ac-gf-directory+.ac-gf-footer .ac-gf-footer-shop {
         margin-bottom: 8px;
         padding-bottom: 8px;
-        border-bottom: none;
+        border-bottom: none
     }
 }
 
 #ac-globalfooter b,
 #ac-globalfooter strong {
-    font-weight: 600;
+    font-weight: 600
 }
 
 #ac-globalfooter .nowrap {
-    white-space: nowrap;
+    white-space: nowrap
 }
 
 #ac-globalfooter .ac-gf-icon::before,
 #ac-globalfooter .ac-gf-icon::after,
 #ac-globalfooter .ac-gf-more::before,
 #ac-globalfooter .ac-gf-more::after {
-    line-height: inherit;
+    line-height: inherit
 }
 
 #ac-globalfooter .ac-gf-breadcrumbs-item::before,
 #ac-globalfooter .ac-gf-breadcrumbs-item>* {
-    float: none;
+    float: none
 }
 
 #ac-globalfooter .ac-gf-buystrip {
-    text-align: center;
+    text-align: center
 }
 
 #ac-globalfooter .ac-gf-footer-locale-link,
 #ac-globalfooter .ac-gf-footer-legal-links-item {
-    float: none;
+    float: none
 }
