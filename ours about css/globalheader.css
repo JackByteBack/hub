@@ -93,7 +93,7 @@
 }
 
 #globalheader :focus-visible {
-    outline: 2px solid var(--sk-focus-color, #165EB4);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
     outline-offset: var(--sk-focus-offset, 1px)
 }
 
@@ -242,7 +242,7 @@ body {
 .globalnav-scrim.globalheader-dark #globalnav,
 .globalnav-scrim #globalnav.globalnav-dark,
 .globalheader-dark #globalnav.globalnav-scrim {
-    --globalnav-background: rgba(22, 94, 180, 0.88)
+    --globalnav-background: rgba(22, 22, 23, .88)
 }
 
 @supports (backdrop-filter: initial) {
@@ -251,7 +251,7 @@ body {
     .globalnav-scrim.globalheader-dark #globalnav,
     .globalnav-scrim #globalnav.globalnav-dark,
     .globalheader-dark #globalnav.globalnav-scrim {
-        --globalnav-background: rgba(22, 94, 180, 0.8)
+        --globalnav-background: rgba(22, 22, 23, .8)
     }
 }
 
@@ -893,7 +893,7 @@ body {
 
 #globalnav .globalnav-link:focus-visible {
     --sk-focus-offset: -7px;
-    outline: 2px solid var(--sk-focus-color, #165EB4);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
     outline-offset: var(--sk-focus-offset, 1px)
 }
 
@@ -2178,7 +2178,7 @@ body {
 
 #globalnav .globalnav-submenu-link:focus-visible {
     --sk-focus-offset: -7px;
-    outline: 2px solid var(--sk-focus-color, #165EB4);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
     outline-offset: var(--sk-focus-offset, 1px)
 }
 
@@ -2922,7 +2922,7 @@ html.globalnav-noscroll-long {
 }
 
 #globalnav .globalnav-searchresults-list-link:focus-visible {
-    outline: 2px solid var(--sk-focus-color, #165EB4);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
     outline-offset: var(--sk-focus-offset, 1px)
 }
 
@@ -4367,7 +4367,7 @@ html[dir=rtl] #globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-nav-image-c
 }
 
 #globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-button:focus-visible {
-    outline: 2px solid var(--sk-focus-color, #165EB4);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
     outline-offset: var(--sk-focus-offset-container, 3px)
 }
 
@@ -5339,7 +5339,7 @@ html[dir=rtl] #globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-nav-image-c
 }
 
 :root {
-    --sk-focus-color: #165EB4;
+    --sk-focus-color: #0071e3;
     --sk-focus-color-alt: rgb(0, 0, 0);
     --sk-focus-offset: 1px;
     --sk-focus-offset-container: 3px
