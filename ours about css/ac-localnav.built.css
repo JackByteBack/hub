@@ -92,7 +92,7 @@
 }
 
 #ac-localnav :focus-visible {
-    outline: 2px solid var(--sk-focus-color, #165EB4);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
     outline-offset: var(--sk-focus-offset, 1px)
 }
 
@@ -122,7 +122,7 @@
 }
 
 #ac-localnav {
-    --localnav-focus-color: var(--sk-focus-color, #165EB4);
+    --localnav-focus-color: var(--sk-focus-color, #0071e3);
     --localnav-focus-color-alt: var(--sk-focus-color-alt, rgb(0, 0, 0));
     --localnav-focus-offset: var(--sk-focus-offset, 1px);
     --localnav-focus-offset-container: var(--sk-focus-offset-container, 3px)
@@ -2108,7 +2108,7 @@
 }
 
 #ac-localnav .ac-ln-menucta-anchor:focus-visible:not(.ac-ln-menucta-click)~.ac-ln-actions .ac-ln-menucta {
-    outline: 2px solid var(--sk-focus-color, #165EB4);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
     outline-offset: -11px;
     margin-top: -7px;
     padding-top: 7px;
@@ -2606,7 +2606,7 @@
 }
 
 #ac-localnav .ac-ln-button:focus-visible {
-    outline: 2px solid var(--sk-focus-color, #165EB4);
+    outline: 2px solid var(--sk-focus-color, #0071e3);
     outline-offset: var(--sk-focus-offset-container, 3px)
 }
 
