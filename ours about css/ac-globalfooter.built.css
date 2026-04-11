@@ -229,7 +229,7 @@ h3 #ac-globalfooter sup {
     line-height: 1
 }
 
-ac-globalfooter-dark #ac-globalfooter {
+.ac-globalfooter-dark #ac-globalfooter {
     --gf-focus-color-alt: var(--sk-focus-color-alt, rgb(255, 255, 255))
 }
 
