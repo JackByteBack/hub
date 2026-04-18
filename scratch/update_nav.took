@@ -1,0 +1,64 @@
+import json
+import re
+
+cwd = "/Users/jack_obito/Desktop/finally hub"
+
+with open(f"{cwd}/debug.json", "r") as f:
+    data = json.load(f)
+
+links = data["props"]["globalNavData"]["links"]
+
+links = [l for l in links if "bag" not in l["name"].lower() and l["name"] != "TSDW "]
+
+mapping = {
+    "apple": {"text": "TCET Hub", "url": "index.html", "name": "apple"},
+    "Notice": {"text": "Notice", "url": "https://www.tcetmumbai.in/examnotification.html", "name": "Notice"},
+    "Results ": {"text": "Results", "url": "https://www.tcetmumbai.in/result.html", "name": "Results"},
+    "TSDW": {"text": "TSDW", "url": "https://www.tcetmumbai.in/studentActivities.html", "name": "TSDW"},
+    " E-Resources": {"text": "E-Resources", "url": "https://www.tcetmumbai.in/E-resources.html", "name": "E-Resources"},
+    "Developer": {"text": "Developer", "url": "https://github.com/JackByteBack", "name": "Developer"},
+    "ALRC": {"text": "ALRC", "url": "https://www.tcetmumbai.in/aboutLRC.html", "name": "ALRC"},
+    "tv-home": {"text": "Erp", "url": "http://erp.tcetmumbai.in", "name": "Erp"},
+    "Contact Information": {"text": "Contact", "url": "https://www.tcetmumbai.in/contact.html", "name": "Contact"},
+    "Travel Direction": {"text": "TEG", "url": "https://www.thakureducation.org", "name": "Accessories"},
+    "About": {"text": "About", "url": "https://www.tcetmumbai.in/about-us.html", "name": "About"}
+}
+
+for link in links:
+    orig_name = link["name"]
+    if orig_name in mapping:
+        m = mapping[orig_name]
+        link["name"] = m["name"]
+        link["text"] = m["text"]
+        link["url"] = m["url"]
+        link["ariaLabel"] = m["text"]
+
+        for attr in link.get("analyticsAttributes", []):
+            if attr["name"] == "data-analytics-title" and "home" not in attr["value"]:
+                attr["value"] = m["name"]
+            elif attr["name"] == "data-analytics-element-engagement":
+                attr["value"] = f"hover - {m['name']}"
+
+data["props"]["globalNavData"]["links"] = links
+
+fixed_json = json.dumps(data)
+
+with open(f"{cwd}/debug.json", "w") as f:
+    json.dump(data, f, indent=4)
+
+def update_html(filepath):
+    try:
+        with open(filepath, "r") as f:
+            content = f.read()
+        
+        pattern = r'(<script[^>]*id="__ACGH_DATA__"[^>]*>).*?(</script>)'
+        new_content = re.sub(pattern, lambda m: f"{m.group(1)}{fixed_json}{m.group(2)}", content, flags=re.DOTALL)
+        
+        with open(filepath, "w") as f:
+            f.write(new_content)
+    except Exception as e:
+        print(f"Error on {filepath}: {e}")
+
+update_html(f"{cwd}/index.html")
+update_html(f"{cwd}/ours about.html")
+print("Done")
